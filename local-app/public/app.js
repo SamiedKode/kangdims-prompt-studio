@@ -8,6 +8,7 @@ const STATIC_EMAIL_HASH = 'd657af6d4bbd2b5b498e130880effb6a9fd6a63253042b86361ec
 const STATIC_LICENSE_HASH = '427f9723f8358efd676358c7d9a3c5243ac2ab2e7750ce8fd001d9dd6cd53d7d';
 const STATIC_SITE = location.hostname.endsWith('.github.io') || new URLSearchParams(location.search).has('static');
 let staticLibraryCache;
+const STATIC_DATA_URL = new URL('library.json?v=content-2026-03', document.baseURI);
 async function sha256(value) { const bytes = new TextEncoder().encode(value); const digest = await crypto.subtle.digest('SHA-256', bytes); return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, '0')).join(''); }
 async function staticApi(path, options = {}) {
   if (path === '/api/auth') {
@@ -17,7 +18,7 @@ async function staticApi(path, options = {}) {
     if (!validEmail || !validLicense) throw new Error('Email atau kode lisensi tidak cocok.');
     return { ok: true, user: 'Kreator lokal', message: 'Akses workspace dibuka.' };
   }
-  if (!staticLibraryCache) staticLibraryCache = fetch(new URL('library.json', document.baseURI)).then((response) => { if (!response.ok) throw new Error('Data static library tidak tersedia.'); return response.json(); });
+  if (!staticLibraryCache) staticLibraryCache = fetch(STATIC_DATA_URL, { cache: 'no-store' }).then((response) => { if (!response.ok) throw new Error('Data static library tidak tersedia.'); return response.json(); });
   const library = await staticLibraryCache;
   if (path === '/api/library') return library;
   const match = path.match(/^\/api\/library\/(.+)$/);
