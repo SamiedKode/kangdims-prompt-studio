@@ -1,0 +1,33 @@
+MASTER PROMPT (Optimized – English)
+
+Cinematic survival sequence, ultra-realistic, 4K, vertical 9:16, immersive storytelling. Dramatic lighting, high contrast, shallow depth of field, natural motion blur, realistic human emotion, cinematic color grading. Atmosphere: tense, urgent, high-stakes.
+
+MAIN CHARACTER: [CHARACTER — detailed appearance, clothing, condition]
+PURSUER: [PURSUER — clear type, threat level, behavior]
+LOCATION: [LOCATION — specific environment, time of day, weather]
+
+CRITICAL RULES:
+- Maintain strict visual consistency of character, pursuer, and environment across all scenes
+- Clear spatial continuity between scenes
+- Realistic physics, movement, and reactions
+- No visual errors, no distortion, no extra limbs, no identity changes
+- Focus strictly on: being chased → entering bunker → inside bunker monitoring
+
+STYLE:
+Handheld camera, dynamic movement, subtle film grain, volumetric lighting, airborne dust particles, fast pacing, intense rhythm, realistic motion physics.
+
+SCENE STRUCTURE:
+
+Scene 1 — Escape to Bunker
+The character runs in panic while being actively chased by the pursuer. Heavy breathing, unstable movement, frequent backward glances. The pursuer remains visible and threatening. The character reaches and rushes toward a hidden bunker entrance.
+
+Scene 2 — Entering the Bunker
+The character quickly discovers and opens the hidden bunker entrance, enters just in time before the pursuer reaches them. Urgent movement, fast interaction with the door. The character immediately moves deeper inside toward a control/monitoring area.
+
+Scene 3 — Inside the Bunker
+Inside a dim, secure bunker. The character watches the pursuer outside through CCTV monitors. Close-ups of tense facial expressions, subtle fear and relief. Screens flicker slightly. The pursuer is still visible outside, searching.
+
+OUTPUT FORMAT:
+- Generate 3 separate video prompts (Scene 1, Scene 2, Scene 3)
+- Each scene must be visually and narratively connected
+- Preserve character identity, environment continuity, and tension throughout

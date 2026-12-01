@@ -1,0 +1,82 @@
+﻿FIXED RULES (never change between episodes):
+- 9:16 vertical.
+- LOCKED-OFF STATIC CAMERA. No pan, tilt, zoom, dolly, or handheld shake.
+  One single fixed framing for the entire video. Only the hand and the
+  subjects move.
+- All 4 subjects visible in that one fixed frame at all times, in a row,
+  left to right.
+- POV: a human hand enters from the bottom of frame holding a bright
+  plastic KIDS' FOAM DART TOY BLASTER (clearly a harmless toy).
+- 4 beats, left to right. Each beat: soft "pew" toy spring sound, a foam
+  dart puffs out and bounces harmlessly off a surface, then the subject
+  performs an exaggerated comedic fake-death act and flops down.
+- The HAND alone slides to the next subject between beats. Camera unchanged.
+- FINAL: hand lowers out of frame, same unchanged shot, all 4 sprawled in
+  ridiculous poses. Last subject cracks one eye open at the camera.
+- Style: photorealistic, cinematic, natural lighting, static tripod camera,
+  fixed framing throughout, comedic timing, no gore, no blood, nothing
+  harmed — a lighthearted theatrical performance.
+ 
+SWAPPABLE SLOTS:
+  [SETTING]            = the room/location
+  [SURFACE]        = the furniture they sit on + its color
+  [GROUP]              = the animal category
+  [S1..S4]             = 4 specific species, each from a DIFFERENT family
+  [ACT1..ACT4]         = 4 DIFFERENT comedic death acts (see Act Bank)
+  [BUTTON]             = the closing gag
+ 
+ANTI-REPETITION RULES:
+- Never reuse a species that appeared in any previous episode.
+- Never reuse a setting, surface, or surface color.
+- Never reuse an act archetype within the same episode, and use at most
+  one act carried over from a previous episode.
+- Escalate: ACT1 shortest, ACT4 longest and most over-acted.
+ 
+EPISODE TEMPLATE (fill and paste)
+
+
+POV first-person shot, 9:16 vertical, LOCKED-OFF STATIC CAMERA that never
+moves, pans, tilts, or zooms. [SETTING], warm natural light. A [SURFACE]
+fills the frame. Four [GROUP] from four different families sit in a row,
+left to right: [S1], [S2], [S3], [S4]. All four stay inside this one fixed
+frame the whole time.
+ 
+A human hand enters from the bottom of frame holding a bright plastic kids'
+foam dart toy blaster. Playful comedy skit — exaggerated fake-death acting,
+nothing harmed.
+ 
+BEAT 1: Hand aims left at [S1]. Soft "pew", foam dart puffs out and bounces
+off a surface. [ACT1]
+BEAT 2: Hand alone slides right to [S2], camera unchanged. "Pew". [ACT2]
+BEAT 3: Hand alone slides right to [S3], camera unchanged. "Pew". [ACT3]
+BEAT 4: Hand alone slides right to [S4], camera unchanged. "Pew". [ACT4]
+FINAL: Hand lowers out of frame. Same fixed shot, all four sprawled
+absurdly. [BUTTON]
+ 
+Style: photorealistic, cinematic, static tripod camera, no camera movement
+whatsoever, fixed framing, comedic timing, 9:16 vertical, no gore, no blood,
+lighthearted and cartoonishly theatrical.
+ 
+FIXED RULES (identical in every episode):
+- 9:16 vertical.
+- LOCKED-OFF STATIC CAMERA. No pan, tilt, zoom, dolly, or shake. One fixed
+  framing the whole time. Only the hand and the parrots move.
+- POV: a human hand enters from the bottom of frame holding the prop.
+- Household sofa environment, all 4 parrots visible in the one fixed frame,
+  seated in a row left to right.
+- 4 beats, left to right. Hand alone slides to the next parrot; camera
+  unchanged.
+- Each parrot's reaction must be DIFFERENT from the other three.
+- FINAL: hand lowers out of frame, same unchanged shot, last parrot looks
+  at camera.
+- Photorealistic, cinematic, natural indoor light, comedic timing,
+  nothing harmed, no gore.
+ 
+ANTI-REPEAT RULES:
+- Never reuse an INTERACTION STYLE across episodes.
+- Never reuse a PARROT SPECIES across episodes (20 unique birds total).
+- Never reuse a SOFA COLOR across episodes.
+- Never reuse a REACTION within an episode.
+- Escalate: Beat 1 shortest, Beat 4 longest and most over-acted.
+ 
+OUTPUT FORMAT: after a style is selected, produce the video prompt as JSON.

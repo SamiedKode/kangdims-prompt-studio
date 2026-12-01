@@ -1,0 +1,58 @@
+🌿 1. Base Image Prompt
+Use this prompt first to generate the starting image of the horse wireframe topiary installation.
+
+```
+A giant life-size horse topiary sculpture made of metal wire mesh stands on a perfectly manicured lawn in the front garden of a luxury modern villa, fixed front three-quarter angle. Hollow open lattice structure, realistic proportions, elegant sculptural form. Small young ornamental topiary plants are precisely aligned with the sculpture’s lower foot, leg openings, one plant for each opening, visibly growing from the grass and lightly wrapping the lower structure. A large industrial crane arm extends diagonally from the upper right with a heavy hook hanging above the sculpture. Ultra photorealistic, natural daylight, sharp focus, premium landscape design aesthetic.
+```
+
+🌱 2. Empty Garden Edit Prompt
+Use this on the first generated image to remove the horse sculpture and leave only the planted layout.
+
+```
+Same exact scene, same camera angle, same lawn and villa garden, but remove the entire horse sculpture completely. Remove all metal wire mesh, remove the crane, remove the hook, remove all installation elements. Leave only small young ornamental topiary plants visible in the grass, precisely positioned where the horse feet, leg openings would be. No sculpture, no animal shape, no metal structure, only the plants remain. Ultra photorealistic, clean luxury garden scene.
+```
+
+🍃 3. Grown Topiary Edit Prompt
+Use this on the original base image to transform the wireframe into a lush grown horse topiary.
+
+```
+Same exact scene, same camera angle, same lawn, same villa garden, same composition, and same lighting as the reference image. Transform the existing wireframe horse sculpture into a fully grown life-size topiary sculpture. Dense mature green foliage has fully grown around the gray metal wire frame and now clearly forms the complete shape of the horse. The topiary looks refined, professionally landscaped, and fully established, while parts of the metal structure remain visibly exposed through the foliage across the body, legs, and details. Remove the crane, remove the hook, and remove all installation equipment. Ultra photorealistic, sharp focus, luxury garden aesthetic.
+```
+
+🪴 4. Remove Metal Frame Edit Prompt
+Use this on the grown topiary image to remove all visible metal and leave a pure plant sculpture.
+
+```
+Take the metallic frame out of this horse.
+```
+
+🌙 5. Night Version Edit Prompt
+Use this on the final topiary image to create a dramatic nighttime version with lighting.
+
+```
+Turn the time of this image into night. It is dark, with two garden lamps shining on the horse structure. Also, inside the horse structure itself, we can see soft internal lighting glowing as well.
+```
+
+🎬 6. Video Prompt
+Use this as a text-to-video prompt to create a cinematic transformation sequence.
+
+```
+Create a single continuous one-take cinematic video shot. No montage, no cutaways, no close-ups. Using the following timeframes:
+00:00 - 00:03
+A giant hollow gray metallic wireframe horse is lowered by a crane onto 4 upright topiary shrubs in the lawn. Motion is slow, stable, realistic, and perfectly aligned. After placement the crane exits upward, and by the end, the horse is fully seated and centered.
+00:03 - 00:05
+Now two garden workers enter and water the 4 shrubs at the horse feet using watering cans and hoses. The full metal wireframe remains intact.
+00:05 - 00:08
+A realistic timelapse begins in the same uninterrupted view. Greenery rapidly grows upward from the 4 shrubs and covers the horse frame from bottom to top. Dense lush foliage fully shapes the horse while some gray metal remains slightly visible underneath.
+00:08 - 00:09
+A brief cinematic close-up shows a worker using metal cutting pliers to cut one small visible metal section of the elephant wireframe. Tight, realistic detail shot focused on the hand, tool, and clipped metal.
+00:09 - 00:11
+Next, still in the same continuous shot, two workers remove the entire metal wireframe until no metal is visible anywhere. Only the finished green horse topiary remains, standing independently
+00:11 - 00:13
+Two workers place two small garden solar lights besides the horse structure 
+00:13 - 00:15
+Finally the camera makes a very subtle smooth push-in with a slight elegant orbit around the front side. The scene gradually shifts from daylight into evening as warm landscape lights softly illuminate the finished horse topiary
+```
+
+✨ You can create these images and videos in [Higgsfield](https://higgsfield.ai/?fpr=3066)
+🎙 Add cinematic voice-overs using [ElevenLabs](https://try.elevenlabs.io/jvbqccfz0mv9)

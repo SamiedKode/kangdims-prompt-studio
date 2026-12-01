@@ -1,0 +1,39 @@
+A) IMPROVED IMAGE PROMPTS
+
+Image 1
+Worker in the backyard of a modern minimalist house burning sorted plastic waste (red, blue, yellow, green) inside a large metal drum, flames actively consuming plastic, edges curling and liquefying into viscous molten material, subtle heat distortion in the air, thin smoke rising, clean white wall background, medium shot, slightly low frontal angle, 35mm lens, shallow depth of field, warm late-afternoon sunlight with strong contrast and realistic shadows, ultra-realistic, cinematic lighting, physically accurate fire and reflections, high detail, natural color grading, 9:16
+
+Image 2
+Viscous molten colored plastic being carefully poured into square paving molds, liquid appears semi-transparent with high gloss, visible flow thickness and surface tension, subtle bubbles and reflections, molds aligned on a rough industrial workbench, worker wearing heat-resistant gloves, macro close-up shot, 85mm lens, sharp focus on liquid texture, dramatic side lighting creating strong specular highlights and reflections, ultra-realistic, cinematic detail, 9:16
+
+Image 3
+Freshly cast paving blocks transitioning from molten to solid, semi-transparent colored blocks with glass-like refraction, some still inside molds, others removed and cooling, arranged neatly on a drying table, faint condensation and surface imperfections visible, eye-level shot, shallow depth of field (foreground sharp, background blurred), soft morning light enhancing translucency and color diffusion, ultra-realistic, high detail, 9:16
+
+Image 4
+Installation process of translucent colored paving blocks in a minimalist house yard, leveled soil base with sand layer visible, worker precisely placing blocks into a geometric pattern, partially completed layout transitioning from raw soil to structured paving, wide shot, consistent camera angle, 35mm lens, natural daylight with neutral tones, sharp textures of soil, sand, and glossy block surfaces, ultra-realistic, 9:16
+
+Image 5
+Nearly completed yard covered with translucent colored paving blocks, strong glass-like reflections and light refraction across surfaces, only small gaps remaining, modern minimalist house in background, slightly elevated camera angle (drone-like perspective), golden hour lighting producing warm highlights and long shadows, cinematic composition, ultra-realistic, 9:16
+
+Image 6 (Final)
+Fully completed yard with perfectly aligned translucent colored paving blocks, highly reflective surfaces with visible light refraction and subtle caustics, clean modern environment, minimalist house facade centered symmetrically, wide cinematic shot, eye-level frontal composition, golden hour sunlight creating dramatic highlights and soft shadows, ultra-realistic, high detail, 9:16
+
+B) IMPROVED VIDEO PROMPTS
+
+Video 1 (Timelapse)
+Timelapse of plastic waste melting inside a metal drum, flames flickering intensely as solid plastic deforms, shrinks, and turns into viscous glowing liquid, visible heat distortion and smoke movement, static medium shot, slightly low angle, warm afternoon lighting, physically accurate fire dynamics, fast-paced 5–6 seconds, ultra-realistic, cinematic, 9:16
+
+Video 2 (Timelapse)
+Timelapse of molten colored plastic being poured into molds, liquid flows smoothly with realistic viscosity, filling edges evenly with slight ripples and reflections, no overflow, worker’s gloved hands moving rapidly, stable macro close-up, strong directional lighting producing dynamic highlights, 5–6 seconds, cinematic realism, 9:16
+
+Video 3 (Timelapse)
+Timelapse of paving blocks cooling and solidifying, material transitions from liquid to semi-solid to fully rigid translucent blocks, subtle shrinkage and surface tightening visible, lighting gradually shifts from warm to soft morning tones, fixed eye-level camera, smooth temporal transition, 5–6 seconds, ultra-realistic, 9:16
+
+Video 4 (Timelapse)
+Timelapse of paving installation, worker rapidly placing blocks in a precise repeating pattern, ground transforms from exposed soil into structured paved surface, consistent alignment and spacing, wide static shot, natural daylight, realistic motion blur, 5–6 seconds, cinematic realism, 9:16
+
+Video 5 (Timelapse)
+Timelapse of final paving completion, remaining gaps fill progressively, reflections intensify as surface area increases, lighting transitions into golden hour with warmer tones and longer shadows, slightly elevated camera angle, smooth pacing 5–6 seconds, ultra-realistic, 9:16
+
+Video 6 (Cinematic Ending)
+Slow cinematic drone rise from ground level to elevated front view of completed yard, revealing full layout of translucent colored paving blocks, realistic reflections, refraction, and subtle light caustics, smooth stabilized motion, depth-rich shadows, golden hour lighting, 5–6 seconds, cinematic finish, 9:16

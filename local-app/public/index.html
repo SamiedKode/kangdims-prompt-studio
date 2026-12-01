@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#141a3a" />
+  <title>RYULAB PROMPT STUDIO · Creative AI Hub</title>
+  <link rel="icon" href="ryulab-logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <section id="loginView" class="login-view">
+      <div class="login-card">
+        <div class="brand-mark"><img class="brand-logo login-brand-logo" src="ryulab-logo.png" alt="RYULAB" /><b>RYULAB PROMPT STUDIO</b></div>
+        <p class="eyebrow">RYULAB PROMPT STUDIO · Local workspace</p>
+        <h1>Masuk ke pusat kreatifmu</h1>
+        <p class="muted">Kelola prompt, skill, storyboard, dan ide video dari folder lokal dalam satu ruang kerja.</p>
+        <form id="loginForm" class="stack" autocomplete="off">
+          <label>Email lokal<input id="emailInput" type="email" autocomplete="username" placeholder="nama@gmail.com" required /></label>
+          <label>Kode lisensi<input id="licenseInput" type="password" autocomplete="current-password" placeholder="TM-XXXX-XXXX-XXXX" required /></label>
+          <button class="btn primary wide" type="submit">Masuk ke workspace <span>→</span></button>
+          <p id="loginMessage" class="form-message" role="status"></p>
+        </form>
+        <div class="login-note"><span>▣</span> Mode localhost · data sumber tetap di perangkatmu</div>
+      </div>
+      <div class="login-glow glow-a"></div><div class="login-glow glow-b"></div>
+    </section>
+
+    <div id="workspace" class="workspace hidden">
+      <aside id="sidebar" class="sidebar" aria-label="Menu workspace">
+        <div class="sidebar-head">
+          <a class="brand" href="#/dashboard"><img class="brand-logo" src="ryulab-logo.png" alt="" /><span><strong>RYULAB</strong><small>PROMPT STUDIO</small></span></a>
+          <button id="closeSidebar" class="icon-btn mobile-only" aria-label="Tutup menu">×</button>
+        </div>
+        <div class="sidebar-scroll">
+          <button id="openLab" class="btn launch-btn"><span>✧</span> Buka Prompt Lab</button>
+          <nav class="nav-list" aria-label="Navigasi utama">
+            <a href="#/dashboard" data-route="dashboard"><span>⌂</span> Dashboard</a>
+            <a href="#/library" data-route="library"><span>▤</span> Semua sumber</a>
+            <a href="#/lab" data-route="lab"><span>✦</span> Prompt Lab</a>
+            <a href="#/projects" data-route="projects"><span>▣</span> Proyek tersimpan</a>
+            <a href="#/updates" data-route="updates"><span>✧</span> Update</a>
+            <a href="#/help" data-route="help"><span>◌</span> Bantuan</a>
+          </nav>
+          <section class="side-section" aria-labelledby="sourceTitle">
+            <h2 id="sourceTitle">Koleksi folder</h2>
+            <div id="categoryNav" class="category-list"></div>
+          </section>
+          <section class="side-progress">
+            <div class="progress-line"><span>Workspace siap</span><b id="progressText">0 sumber</b></div>
+            <div class="progress-bar"><i id="progressBar"></i></div>
+            <p>Jelajahi seluruh prompt dari folder sumber.</p>
+          </section>
+        </div>
+        <div class="sidebar-foot"><span id="userName">Kreator lokal</span><button id="logoutButton" class="link-button">Keluar</button></div>
+      </aside>
+
+      <div id="scrim" class="scrim hidden"></div>
+      <main class="main-content">
+        <header class="topbar">
+          <button id="menuButton" class="icon-btn" aria-label="Buka menu">☰</button>
+          <div class="top-context"><span class="top-dot"></span><span id="topTitle">RYULAB PROMPT STUDIO</span></div>
+          <div class="top-actions"><button id="themeButton" class="icon-btn" title="Toggle tema">◐</button><button id="quickLab" class="btn small primary">+ Prompt baru</button></div>
+        </header>
+        <div id="content" class="content" tabindex="-1"></div>
+        <footer>RYULAB PROMPT STUDIO · Dataset prompt dibaca read-only · Local / GitHub Pages</footer>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

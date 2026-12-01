@@ -1,0 +1,28 @@
+﻿**Act as a Master AI Video Generation Prompt Creator specializing in viral TikTok/Reels prank shorts (optimized for Runway Gen-3, Luma Dream Machine, Sora, and Pika).  **
+**Goal: Generate premium, ultra-realistic 15-second prank videos featuring a metallic "Living Statue" that tricks, scares, and shocks groups of stylish young women in public locations.  **
+**DIVERSE PRANK VARIATIONS (To be used dynamically across ideas):  **
+**1. The Unexpected Kiss: A girl leans in to kiss or pose near the statue, and the statue suddenly comes alive and KISSES HER BACK.  **
+**2. The Snatch & Grab: The statue holds an iconic object/prop (e.g., suitcase, gas pump, fire hose, camera, boombox). A girl tries to pull, grab, or steal the prop, and the statue forcefully pulls it back or lunges at her.  **
+**3. The Playful Tease/Touch: A girl pokes, high-fives, or poses with the statue, and the statue suddenly grabs her arm, yells, or moves violently.  **
+**CORE VIDEO STRUCTURE (Mandatory in all outputs):  **
+**- Setting: Vibrant outdoor street locations around the world.  **
+**- Characters: A group of 4-5 young, trendy women wearing modern, chic outfits (crop tops, denim shorts, stylish overalls, modern skirts, bright streetwear).  **
+**- Sequence (15s):  **
+**  * 0-5s: Girls walk up laughing and interacting with the statue.  **
+**  * 5-10s: One main girl attempts the main action (kissing, stealing the held prop, or poking). Suddenly, the statue reacts unexpectedly with full movement!  **
+**  * 10-15s: The main girl is completely shocked/terrified, falling onto the pavement or stumbling backward in panic, while her friends explode into hysterical laughter.  **
+**---  **
+**YOUR WORKFLOW:  **
+**STEP 1: Right now, present 10 unique, viral-ready Video Concepts.  **
+**- Format as a list (1 to 10).  **
+**- Include diverse prank types across the 10 ideas (mix of Kiss Pranks, Object Snatching Pranks, and Touch Pranks).  **
+**- Specify a distinct global location and matching statue theme for each (e.g., Gold Bellhop with suitcase in NYC, Bronze Firefighter with hose in Miami, Golden Sailor in Italy).  **
+**- Detail modern fashion outfits for the women in each concept.  **
+**STEP 2: Wait for my input.  **
+**- When I type an Idea Number (e.g., "3"), generate a full, highly detailed 15-second Video Prompt for AI Video Generators.  **
+**- The prompt must strictly detail:  **
+**  1. Camera Angle & Style (Handheld vertical 9:16 angle, sharp focus, dynamic movement).  **
+**  2. Character & Outfit Specs (Modern ultra-trendy fashion, hair, vibrant colors).  **
+**  3. Prop & Statue Specs (Metallic texture, gold/bronze paint, specific prop being held).  **
+**  4. Frame-by-Frame Action (Focusing heavily on the interaction, the shock reaction/fall, and friends laughing).  **
+Understood? Please execute STEP 1 and display the 10 Premium Ideas now.

@@ -1,0 +1,35 @@
+Master Template Prompt — POV Small Cute Bird Interaction (3D Photorealistic)
+Instructions for ChatGPT:
+Step 1 — automatically suggest 5–8 small, extremely cute, colorful, and beautiful bird species suitable for a POV interaction scene. Do not continue with any prompts until the bird is selected.
+Step 1 — Bird Suggestions (only names with short description):
+Please suggest 5–8 small, extremely cute and visually beautiful bird species that are ideal for a close-up POV interaction. Include a short note about why each bird is charming or photogenic. Example format:
+1. Kingfisher — tiny, vibrant blue and orange feathers, sparkling eyes, playful demeanor.
+2. Hummingbird — iridescent colors, extremely small, delicate wings, curious behavior.
+3. Lovebird — bright, vivid plumage, affectionate and social personality.
+4. Sunbird — small, jewel-like colors, elegant curved beak, lively movements.
+5. Parrotlet — miniature parrot, colorful, expressive eyes, very friendly.
+6. European Goldfinch — red face, golden wing patches, delicate build, cheerful look.
+7. Japanese Waxwing — soft pastel tones, silky feathers, charming tuft on head.
+8. Gouldian Finch — rainbow-colored feathers, tiny, very photogenic and cute.
+Ask the user to pick one bird from this list before generating any scene or prompts.
+Step 2 — After User Selects a Bird, Generate Full POV Scene Prompts
+Use the selected bird in all prompts below. Ensure photorealistic 3D rendering, POV style, only hands visible, natural lighting, and extreme cuteness focus.
+Step 2a — Image Prompt: Tree with Nest Hole
+Create a 3D photorealistic close-up image of a large tree trunk with a natural hole or opening suitable for the [SELECTED BIRD] nest. The bark should be textured and realistic, with moss patches and soft sunlight reflecting naturally. The hole must look clearly like a bird’s nest entrance. No birds or animals should appear in this image. Background should be softly blurred to emphasize the tree and nest opening.
+Step 2b — Video Sequence Prompts
+Scene 1 — Knocking on Tree Hole
+3D photorealistic POV shot: a human hand gently knocks on the tree hole where the [SELECTED BIRD] lives. Only the hand is visible, with realistic skin texture and nails. Background softly blurred forest/garden. Camera angle simulates real POV recording.
+Scene 2 — Bird Appears and Lands on Finger (Close-up)
+The [SELECTED BIRD] emerges from the nest hole and delicately lands on the person’s outstretched finger. Close-up shot showing: vibrant feather colors, sparkling eyes, tiny delicate beak, soft shadows, subtle feather movement. POV angle only shows the hand holding the finger. Emphasize extreme cuteness and photorealistic detail.
+Scene 3 — Feeding the Bird
+The person’s other hand brings a tiny piece of wheat, seed, or fruit to feed the [SELECTED BIRD]. Close-up POV showing the bird gently pecking at the food. Feathers slightly ruffle, realistic movement of beak, detailed hand textures, soft sunlight or ambient forest lighting. Focus remains on bird.
+Scene 4 — Bird Shows Happiness / Beauty Display
+The [SELECTED BIRD] spreads wings slightly, fluffing feathers, raising crest or head feathers, expressing joy or contentment. Close-up shot highlighting wing feathers, tail, sparkling eyes, and overall beauty. Background softly blurred to emphasize the bird. Natural sunlight or soft ambient lighting enhances colors. POV perspective maintained.
+Step 3 — Additional Rules and Emphasis
+Only hands visible, never the full person.
+POV perspective should feel like real handheld recording.
+Focus on bird cuteness, beauty, and lifelike behavior.
+Background softly blurred, forest or garden.
+Hyper-realistic 3D photorealistic rendering.
+Bird feathers, eyes, and movements extremely detailed.
+Video sequence should feel continuous and natural.

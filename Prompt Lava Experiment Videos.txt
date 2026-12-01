@@ -1,0 +1,28 @@
+﻿OBJECT: [OBJECT NAME]
+The scene takes place at an extremely high altitude, far above a huge active lava crater. The
+lava is very far below, creating a dramatic sense of height and scale.
+Start inside the open rear cargo area of a large aircraft, but do NOT show the entire aircraft.
+Only show the open rear section and 3–4 realistic people around the [OBJECT NAME].
+The people are physically pushing the [OBJECT NAME] toward the open aircraft door. After
+a very brief moment, they push it completely out of the aircraft.
+The [OBJECT NAME] falls freely from an extreme height toward the lava far below. The
+camera follows the falling object smoothly from behind and slightly above, clearly showing
+the enormous distance between the object and the lava.
+The object must remain exactly the same object throughout the entire video. Do not
+transform, resize, replace, duplicate, or redesign it.
+As the object reaches the lava, it crashes directly into the molten surface, creating a
+powerful realistic lava splash and explosive reaction with molten lava, fire, smoke, sparks,
+and glowing debris.
+Immediately after the impact, briefly show the lava reaction from a closer cinematic angle
+and hold the final shot for the last 4 seconds.
+Fast pacing: aircraft interior → people push object → object falls from extreme height → lava
+impact → explosion → final lava shot.
+Visual style: ultra-photorealistic, cinematic action footage, realistic human movement,
+realistic gravity and physics, massive scale, detailed molten lava, natural lighting, realistic
+smoke and fire, smooth camera tracking, realistic motion blur, high detail, vertical 9:16
+composition.
+IMPORTANT: Do not show a full aircraft flying in the sky. Do not make the object look like or
+become part of the aircraft. The aircraft is only a brief starting location for the object. Keep
+the [OBJECT NAME] clearly recognizable and physically separate from the aircraft.
+No cartoon style, no CGI look, no unrealistic floating, no duplicated objects, no object
+transformation, no extra objects, no text, no logos, no watermark.

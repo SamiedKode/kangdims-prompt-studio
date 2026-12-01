@@ -1,0 +1,946 @@
+{
+  "generatedAt": "2026-12-01T08:56:15.911Z",
+  "total": 94,
+  "catalog": [
+    {
+      "id": "IyBBSSBGQU1JTFkgVklERU8g4oCUIE1BU1RFUiBQUk9NUFQudHh0",
+      "name": "# AI FAMILY VIDEO — MASTER PROMPT.txt",
+      "path": "# AI FAMILY VIDEO — MASTER PROMPT.txt",
+      "bytes": 10675,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "IyBNQVNURVIgUFJPTVBUIOKAlCBESVkgQ1JBRlQgMTAtU0VDT05EIFZJREVPIEdFTkVSQVRPUi50eHQ",
+      "name": "# MASTER PROMPT — DIY CRAFT 10-SECOND VIDEO GENERATOR.txt",
+      "path": "# MASTER PROMPT — DIY CRAFT 10-SECOND VIDEO GENERATOR.txt",
+      "bytes": 16741,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "IyBNQVNURVIgUFJPTVBUIEFJIFZpbnRhZ2UgT2JqZWN0IFJlc3RvcmF0aW9uLnR4dA",
+      "name": "# MASTER PROMPT AI Vintage Object Restoration.txt",
+      "path": "# MASTER PROMPT AI Vintage Object Restoration.txt",
+      "bytes": 14740,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "IyBNQVNURVIgUFJPTVBUXyAxMC1TRUNPTkQgQUkgRklUTkVTUyBWSURFTyBHRU5FUkFUT1IudHh0",
+      "name": "# MASTER PROMPT_ 10-SECOND AI FITNESS VIDEO GENERATOR.txt",
+      "path": "# MASTER PROMPT_ 10-SECOND AI FITNESS VIDEO GENERATOR.txt",
+      "bytes": 14610,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "IyBNQVNURVIgUFJPTVBUXyBWSVJBTCBDQVJQRVQgQ0xFQU5JTkcgVklERU9TIFdJVEggQSBHVUFSQU5URUVEIEZVTEwtQ0FSUEVUIEZJTkFMIFJFVkVBTC50eHQ",
+      "name": "# MASTER PROMPT_ VIRAL CARPET CLEANING VIDEOS WITH A GUARANTEED FULL-CARPET FINAL REVEAL.txt",
+      "path": "# MASTER PROMPT_ VIRAL CARPET CLEANING VIDEOS WITH A GUARANTEED FULL-CARPET FINAL REVEAL.txt",
+      "bytes": 14861,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "M0QgU3RyZWV0IFBhaW50aW5nLnR4dA",
+      "name": "3D Street Painting.txt",
+      "path": "3D Street Painting.txt",
+      "bytes": 13238,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "QUkgKEVwb3h5IHRhYmxlKS50eHQ",
+      "name": "AI (Epoxy table).txt",
+      "path": "AI (Epoxy table).txt",
+      "bytes": 5046,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "QUkgQW5pbWFzaShHdUd1R2FHYSkudHh0",
+      "name": "AI Animasi(GuGuGaGa).txt",
+      "path": "AI Animasi(GuGuGaGa).txt",
+      "bytes": 4157,
+      "kind": "Prompt text",
+      "category": "Lainnya",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "QU5JTUFMIERJU0FTVEVSIFJFU0NVRSBQUk9NUFQucGRm",
+      "name": "ANIMAL DISASTER RESCUE PROMPT.pdf",
+      "path": "ANIMAL DISASTER RESCUE PROMPT.pdf",
+      "bytes": 36542,
+      "kind": "PDF",
+      "category": "Animals & Wildlife",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "QmlyZHMgTmVzdCBDcmFmdCDigJMgTUFTVEVSIFBST01QVC50eHQ",
+      "name": "Birds Nest Craft – MASTER PROMPT.txt",
+      "path": "Birds Nest Craft – MASTER PROMPT.txt",
+      "bytes": 2846,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "ZGl5IHBhdmluZ2Jsb2sudHh0",
+      "name": "diy pavingblok.txt",
+      "path": "diy pavingblok.txt",
+      "bytes": 4883,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "Q2xhdWRlIFNraWxsXGRyaXZlLWRvd25sb2FkLTIwMjYxMTI0VDE0MTgwNVotMS0wMDEuemlw",
+      "name": "drive-download-20261124T141805Z-1-001.zip",
+      "path": "Claude Skill/drive-download-20261124T141805Z-1-001.zip",
+      "bytes": 80061,
+      "kind": "Arsip",
+      "category": "Skills & Systems",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "R2VtaW5pIFNraWxsXGdlbWluaSBkb2N1bWVudGFyeS1za2lsbC56aXA",
+      "name": "gemini documentary-skill.zip",
+      "path": "Gemini Skill/gemini documentary-skill.zip",
+      "bytes": 25415,
+      "kind": "Arsip",
+      "category": "Video & Cinematic",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "U3Rvcnlib2FyZCBBZmZpbGlhdGVcR1BUcyBTZWVkYW5jZSBWaWRlby50eHQ",
+      "name": "GPTs Seedance Video.txt",
+      "path": "Storyboard Affiliate/GPTs Seedance Video.txt",
+      "bytes": 156,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "R3Vlc3NpbmcgUXVpeiBQcm9tcHQgTWFzdGVyLnR4dA",
+      "name": "Guessing Quiz Prompt Master.txt",
+      "path": "Guessing Quiz Prompt Master.txt",
+      "bytes": 8354,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "R2VtaW5pIFNraWxsXEhpc3RvcmljYWwgIHZpcmFsIGFuaW1hdGlvbiBza2lsbC56aXA",
+      "name": "Historical  viral animation skill.zip",
+      "path": "Gemini Skill/Historical  viral animation skill.zip",
+      "bytes": 6880,
+      "kind": "Arsip",
+      "category": "Skills & Systems",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "SG90IE1ldGFsIEJhbGwgQVNNUiBQcm9tcHQgTWFzdGVyLnR4dA",
+      "name": "Hot Metal Ball ASMR Prompt Master.txt",
+      "path": "Hot Metal Ball ASMR Prompt Master.txt",
+      "bytes": 4075,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "aHlkcnVhbGxpYyBwcmVzcyAudHh0",
+      "name": "hydruallic press .txt",
+      "path": "hydruallic press .txt",
+      "bytes": 3971,
+      "kind": "Prompt text",
+      "category": "Lainnya",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "S09ERSBSQUhBU0lBIFVOVFVLIEdFTkVSQVRFIFZJREVPIERJIEdPT0dMRSBGTE9XLnBkZg",
+      "name": "KODE RAHASIA UNTUK GENERATE VIDEO DI GOOGLE FLOW.pdf",
+      "path": "KODE RAHASIA UNTUK GENERATE VIDEO DI GOOGLE FLOW.pdf",
+      "bytes": 81464,
+      "kind": "PDF",
+      "category": "Video & Cinematic",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TWFzdGVyIEFiYW5kb25lZCBWaWxsYWdlLEdob3N0bHkgRm9nLnR4dA",
+      "name": "Master Abandoned Village,Ghostly Fog.txt",
+      "path": "Master Abandoned Village,Ghostly Fog.txt",
+      "bytes": 6108,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "bWFzdGVyIE1vb25saXQgQ291bnRyeXNpZGUgQ290dGFnZS50eHQ",
+      "name": "master Moonlit Countryside Cottage.txt",
+      "path": "master Moonlit Countryside Cottage.txt",
+      "bytes": 3238,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "bWFzdGVyIE9iamVjdCBSZXN0b3JhdGlvbi50eHQ",
+      "name": "master Object Restoration.txt",
+      "path": "master Object Restoration.txt",
+      "bytes": 18172,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TUFTVEVSIFBST01QVCDigJQgVklSQUwgSU5EVVNUUklBTCBGUlVJVCBDUlVTSElORyBBSSBWSURFT1MudHh0",
+      "name": "MASTER PROMPT — VIRAL INDUSTRIAL FRUIT CRUSHING AI VIDEOS.txt",
+      "path": "MASTER PROMPT — VIRAL INDUSTRIAL FRUIT CRUSHING AI VIDEOS.txt",
+      "bytes": 7193,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TUFTVEVSIFBST01QVCBGaXJld29yayBWaWRlbyBDcmVhdG9yLnR4dA",
+      "name": "MASTER PROMPT Firework Video Creator.txt",
+      "path": "MASTER PROMPT Firework Video Creator.txt",
+      "bytes": 7811,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TWFzdGVyIHByb21wdCBIeWRybyBEaXBwaW5nIGFzbXIudHh0",
+      "name": "Master prompt Hydro Dipping asmr.txt",
+      "path": "Master prompt Hydro Dipping asmr.txt",
+      "bytes": 8810,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "bWFzdGVyIHByb21wdCBNb29ubGl0IERyZWFtc2NhcGUgJiBBdXR1bW4gRmFudGFzeS50eHQ",
+      "name": "master prompt Moonlit Dreamscape & Autumn Fantasy.txt",
+      "path": "master prompt Moonlit Dreamscape & Autumn Fantasy.txt",
+      "bytes": 6266,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TUFTVEVSIFBST01QVF8gSFlQRVItUkVBTElTVElDIFNUUklORy1BUlQgVklERU8gRElSRUNUT1IudHh0",
+      "name": "MASTER PROMPT_ HYPER-REALISTIC STRING-ART VIDEO DIRECTOR.txt",
+      "path": "MASTER PROMPT_ HYPER-REALISTIC STRING-ART VIDEO DIRECTOR.txt",
+      "bytes": 9698,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TWFzdGVyIHByb21wdE1hcmJsZSBQbGFzdGVyLnR4dA",
+      "name": "Master promptMarble Plaster.txt",
+      "path": "Master promptMarble Plaster.txt",
+      "bytes": 17078,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TWFzdGVyIHBycm9tcHQgR2FyZGVuLnR4dA",
+      "name": "Master prrompt Garden.txt",
+      "path": "Master prrompt Garden.txt",
+      "bytes": 19164,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TXVzZSBTa2lsbFxtYXN0ZXItcHJvbXB0LXYzLjIubWQudHh0",
+      "name": "master-prompt-v3.2.md.txt",
+      "path": "Muse Skill/master-prompt-v3.2.md.txt",
+      "bytes": 24254,
+      "kind": "Skill text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "TWluaWF0dXJlIENhciBVbmJveGluZyBQcm9tcHRfLnR4dA",
+      "name": "Miniature Car Unboxing Prompt_.txt",
+      "path": "Miniature Car Unboxing Prompt_.txt",
+      "bytes": 1471,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "bW90aW9uLWdyYXBoaWNzLWJ5LWdyYXRpc2FuLnNraWxs",
+      "name": "motion-graphics-by-gratisan.skill",
+      "path": "motion-graphics-by-gratisan.skill",
+      "bytes": 12269,
+      "kind": "Skill binary",
+      "category": "Video & Cinematic",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "b21wLXdpbmRvd3MteDY0LmV4ZQ",
+      "name": "omp-windows-x64.exe",
+      "path": "omp-windows-x64.exe",
+      "bytes": 224254976,
+      "kind": "Executable",
+      "category": "Lainnya",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UGFycm90IENvbWVkeSBWaWRlbyBBSS50eHQ",
+      "name": "Parrot Comedy Video AI.txt",
+      "path": "Parrot Comedy Video AI.txt",
+      "bytes": 2471,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UGFycm90cyBEcmFtYSB2aWRlbyBDcmVhdGluZyBNYXN0ZXIgUHJvbXB0LnR4dA",
+      "name": "Parrots Drama video Creating Master Prompt.txt",
+      "path": "Parrots Drama video Creating Master Prompt.txt",
+      "bytes": 4043,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "Q2xhdWRlIFNraWxsXHBpeGVsLXN0b3J5LXZpZGVvLXNraWxsLnppcA",
+      "name": "pixel-story-video-skill.zip",
+      "path": "Claude Skill/pixel-story-video-skill.zip",
+      "bytes": 196488,
+      "kind": "Arsip",
+      "category": "Video & Cinematic",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEFJIEN1dGUgUGV0IEFuaW1hbC50eHQ",
+      "name": "Prompt AI Cute Pet Animal.txt",
+      "path": "Prompt AI Cute Pet Animal.txt",
+      "bytes": 5192,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEFJIFVuZGVyd2F0ZXIudHh0",
+      "name": "Prompt AI Underwater.txt",
+      "path": "Prompt AI Underwater.txt",
+      "bytes": 3607,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEFuaW1hbCBNaW5pLnR4dA",
+      "name": "Prompt Animal Mini.txt",
+      "path": "Prompt Animal Mini.txt",
+      "bytes": 1412,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEFuaW1hbCBTcG9ydHMgQUkudHh0",
+      "name": "Prompt Animal Sports AI.txt",
+      "path": "Prompt Animal Sports AI.txt",
+      "bytes": 6499,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEFuaW1hbC50eHQ",
+      "name": "Prompt Animal.txt",
+      "path": "Prompt Animal.txt",
+      "bytes": 1481,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGFzbXIgIHJhaW4udHh0",
+      "name": "prompt asmr  rain.txt",
+      "path": "prompt asmr  rain.txt",
+      "bytes": 6345,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGFzbXIgZm9vZC50eHQ",
+      "name": "prompt asmr food.txt",
+      "path": "prompt asmr food.txt",
+      "bytes": 8117,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGJ1bmtlciB6b21iaWUudHh0",
+      "name": "prompt bunker zombie.txt",
+      "path": "prompt bunker zombie.txt",
+      "bytes": 2099,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGJ1cnVuZyBhbmVoLnR4dA",
+      "name": "prompt burung aneh.txt",
+      "path": "prompt burung aneh.txt",
+      "bytes": 3882,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGJ1cnVuZyB0YW5nYW4udHh0",
+      "name": "prompt burung tangan.txt",
+      "path": "prompt burung tangan.txt",
+      "bytes": 2730,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UFJPTVBUIENBUkEgTUVNQlVBVCBEUkFNQSBDSElOQSAmIElORE9ORVNJQS5kb2N4LnR4dA",
+      "name": "PROMPT CARA MEMBUAT DRAMA CHINA & INDONESIA.docx.txt",
+      "path": "PROMPT CARA MEMBUAT DRAMA CHINA & INDONESIA.docx.txt",
+      "bytes": 1425,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGNpcmN1cyBtYWdpYyBzaG93IGFuaW1hdGlvbnMudHh0",
+      "name": "prompt circus magic show animations.txt",
+      "path": "prompt circus magic show animations.txt",
+      "bytes": 3226,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IENsZWF2ZXIgQmlyZC50eHQ",
+      "name": "Prompt Cleaver Bird.txt",
+      "path": "Prompt Cleaver Bird.txt",
+      "bytes": 1844,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IERJWSBPYmplY3RzLnR4dA",
+      "name": "Prompt DIY Objects.txt",
+      "path": "Prompt DIY Objects.txt",
+      "bytes": 7755,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IEZydWl0IEhvbWUgVHJhbnNmb3JtYXRpb24udHh0",
+      "name": "Prompt Fruit Home Transformation.txt",
+      "path": "Prompt Fruit Home Transformation.txt",
+      "bytes": 4016,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IGhhaXJjdXQudHh0",
+      "name": "prompt haircut.txt",
+      "path": "prompt haircut.txt",
+      "bytes": 3723,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IGh5ZHJvbGlzdGljLnR4dA",
+      "name": "Prompt hydrolistic.txt",
+      "path": "Prompt hydrolistic.txt",
+      "bytes": 1366,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IElOU0VDVCBSRVNFQVJDSCBQT1YgU1lTVEVNLnR4dA",
+      "name": "Prompt INSECT RESEARCH POV SYSTEM.txt",
+      "path": "Prompt INSECT RESEARCH POV SYSTEM.txt",
+      "bytes": 7219,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IExhdmEgRXhwZXJpbWVudCBWaWRlb3MudHh0",
+      "name": "Prompt Lava Experiment Videos.txt",
+      "path": "Prompt Lava Experiment Videos.txt",
+      "bytes": 2119,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IG1hc3RlciBDb2xvciBNaXhpbmcudHh0",
+      "name": "prompt master Color Mixing.txt",
+      "path": "prompt master Color Mixing.txt",
+      "bytes": 12557,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IE1hc3RlciBDb250ZW50IERpcmVjdG9yLCBDYXJ0b29uIFB1enpsZSBEZXNpZ25lciwgVmlzdWFsIFJpZGRsZSBDcmVhdG9yLCBDaW5lbWF0aWMgUHJvbXB0IEVuZ2luZWVyLCBhbmQgR29vZ2xlIFZlbyAzIFByb21wdCBTcGVjaWFsaXN0LnR4dA",
+      "name": "Prompt Master Content Director, Cartoon Puzzle Designer, Visual Riddle Creator, Cinematic Prompt Engineer, and Google Veo 3 Prompt Specialist.txt",
+      "path": "Prompt Master Content Director, Cartoon Puzzle Designer, Visual Riddle Creator, Cinematic Prompt Engineer, and Google Veo 3 Prompt Specialist.txt",
+      "bytes": 4113,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IG1hc3RlciBIb2xseXdvb2QgQmVoaW5kIHRoZSBTY2VuZXMgVmlkZW9zLnR4dA",
+      "name": "prompt master Hollywood Behind the Scenes Videos.txt",
+      "path": "prompt master Hollywood Behind the Scenes Videos.txt",
+      "bytes": 4422,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IG1hc3RlciBxdWl6LnR4dA",
+      "name": "prompt master quiz.txt",
+      "path": "prompt master quiz.txt",
+      "bytes": 13958,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IG1hc3RlciBTdGF0dWUgUHJhbmsgVmlkZW9zLnR4dA",
+      "name": "Prompt master Statue Prank Videos.txt",
+      "path": "Prompt master Statue Prank Videos.txt",
+      "bytes": 2882,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IE1hc3RlciBTdGlrbWFuIEdyYXRpc2FuLnR4dA",
+      "name": "Prompt Master Stikman Gratisan.txt",
+      "path": "Prompt Master Stikman Gratisan.txt",
+      "bytes": 58939,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "U3Rvcnlib2FyZCBBZmZpbGlhdGVcUHJvbXB0IG1hc3RlciBzdG9yeWJvYXJkLnR4dA",
+      "name": "Prompt master storyboard.txt",
+      "path": "Storyboard Affiliate/Prompt master storyboard.txt",
+      "bytes": 222,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IE1hc3RlciBWSVJBTCBBSSBCaXJkIE5lc3QgQnVpbGRpbmcudHh0",
+      "name": "Prompt Master VIRAL AI Bird Nest Building.txt",
+      "path": "Prompt Master VIRAL AI Bird Nest Building.txt",
+      "bytes": 5523,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IG1hc3RlciBWSVJBTCBBSSBHbGFzcyBCcmVha2luZyBBU01SLnR4dA",
+      "name": "Prompt master VIRAL AI Glass Breaking ASMR.txt",
+      "path": "Prompt master VIRAL AI Glass Breaking ASMR.txt",
+      "bytes": 3446,
+      "kind": "Prompt text",
+      "category": "ASMR & Satisfying",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IG1hc3RlciBWaXJhbCBBSSBSb2xsZXIgQ29hc3RlciBWaWRlb3MudHh0",
+      "name": "Prompt master Viral AI Roller Coaster Videos.txt",
+      "path": "Prompt master Viral AI Roller Coaster Videos.txt",
+      "bytes": 8798,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IG1hc3RlcklOVEVSQUNUSVZFIEVNRVJHRU5DWSBSRVNDVUUgUFJPTVBUIEdFTkVSQVRPUi50eHQ",
+      "name": "Prompt masterINTERACTIVE EMERGENCY RESCUE PROMPT GENERATOR.txt",
+      "path": "Prompt masterINTERACTIVE EMERGENCY RESCUE PROMPT GENERATOR.txt",
+      "bytes": 14717,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IE1pbmlhdHVyZVRpbm55LnR4dA",
+      "name": "prompt MiniatureTinny.txt",
+      "path": "prompt MiniatureTinny.txt",
+      "bytes": 12887,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IG1vdGlvbi50eHQ",
+      "name": "prompt motion.txt",
+      "path": "prompt motion.txt",
+      "bytes": 1189,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IE5hdHVyZUFJLnR4dA",
+      "name": "Prompt NatureAI.txt",
+      "path": "Prompt NatureAI.txt",
+      "bytes": 5023,
+      "kind": "Prompt text",
+      "category": "Story & Education",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IFBhcGVyIENyYWZ0LnR4dA",
+      "name": "prompt Paper Craft.txt",
+      "path": "prompt Paper Craft.txt",
+      "bytes": 8165,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IHJ1c3QgcmVtb3Zlci50eHQ",
+      "name": "Prompt rust remover.txt",
+      "path": "Prompt rust remover.txt",
+      "bytes": 5115,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFNjdWxwdHVyZSBWaWRlb3MudHh0",
+      "name": "Prompt Sculpture Videos.txt",
+      "path": "Prompt Sculpture Videos.txt",
+      "bytes": 1158,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "U3Rvcnlib2FyZCBBZmZpbGlhdGVcUHJvbXB0IFN0b3J5Ym9hcmQudHh0",
+      "name": "Prompt Storyboard.txt",
+      "path": "Storyboard Affiliate/Prompt Storyboard.txt",
+      "bytes": 1648,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IHRvcGlhcnkudHh0",
+      "name": "Prompt topiary.txt",
+      "path": "Prompt topiary.txt",
+      "bytes": 4723,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "U3Rvcnlib2FyZCBBZmZpbGlhdGVcUHJvbXB0IFZpZGVvIE9tbmkgZmxhc2gudHh0",
+      "name": "Prompt Video Omni flash.txt",
+      "path": "Storyboard Affiliate/Prompt Video Omni flash.txt",
+      "bytes": 2020,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFZpcmFsIEFJIEJhbmFuYSBMZWFmIENyYWZ0LnR4dA",
+      "name": "Prompt Viral AI Banana Leaf Craft.txt",
+      "path": "Prompt Viral AI Banana Leaf Craft.txt",
+      "bytes": 9293,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFZpcmFsIEFJIE1pbmlhdHVyZSBSZXN0b3JhdGlvbiBWaWRlb3MudHh0",
+      "name": "Prompt Viral AI Miniature Restoration Videos.txt",
+      "path": "Prompt Viral AI Miniature Restoration Videos.txt",
+      "bytes": 920,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFZpcmFsIEJhY2t5YXJkIFRyYW5zZm9ybWF0aW9uLnR4dA",
+      "name": "Prompt Viral Backyard Transformation.txt",
+      "path": "Prompt Viral Backyard Transformation.txt",
+      "bytes": 5877,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFZpcmFsIENpbmVtYSA0RFgudHh0",
+      "name": "Prompt Viral Cinema 4DX.txt",
+      "path": "Prompt Viral Cinema 4DX.txt",
+      "bytes": 11045,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0IFZpcmFsIEdhcmRlbiBUcmFuc2Zvcm1hdGlvbi50eHQ",
+      "name": "Prompt Viral Garden Transformation.txt",
+      "path": "Prompt Viral Garden Transformation.txt",
+      "bytes": 2610,
+      "kind": "Prompt text",
+      "category": "Craft & DIY",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "cHJvbXB0IHdpbGRsaWZlLnJ0Zg",
+      "name": "prompt wildlife.rtf",
+      "path": "prompt wildlife.rtf",
+      "bytes": 2309,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "UHJvbXB0bWFzdGVyIEdsYXNzIEJvdHRsZSBJbXBhY3QgJiBTbG93LU1vdGlvbiBTaGF0dGVyIE1hc3RlciBQcm9tcHQudHh0",
+      "name": "Promptmaster Glass Bottle Impact & Slow-Motion Shatter Master Prompt.txt",
+      "path": "Promptmaster Glass Bottle Impact & Slow-Motion Shatter Master Prompt.txt",
+      "bytes": 6740,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "c2VlZGFuZS0yLjUtMzBzLXVuaWZpZWQtc2tpbGwuemlw",
+      "name": "seedane-2.5-30s-unified-skill.zip",
+      "path": "seedane-2.5-30s-unified-skill.zip",
+      "bytes": 11084,
+      "kind": "Arsip",
+      "category": "Skills & Systems",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "U0tJTEwubWQ",
+      "name": "SKILL.md",
+      "path": "SKILL.md",
+      "bytes": 15893,
+      "kind": "Skill text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VEFMS0lORy1GUlVJVFMgKEhFQUxUSCkgVklERU8gUFJPTVBUUy50eHQ",
+      "name": "TALKING-FRUITS (HEALTH) VIDEO PROMPTS.txt",
+      "path": "TALKING-FRUITS (HEALTH) VIDEO PROMPTS.txt",
+      "bytes": 9554,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VGhlIE1hc3RlciBQcm9tcHRQbGFudCBHcm93dGgudHh0",
+      "name": "The Master PromptPlant Growth.txt",
+      "path": "The Master PromptPlant Growth.txt",
+      "bytes": 4012,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "dG9vdGggcHJvbXB0LnR4dA",
+      "name": "tooth prompt.txt",
+      "path": "tooth prompt.txt",
+      "bytes": 1842,
+      "kind": "Prompt text",
+      "category": "Skills & Systems",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VHJhbXBvbGluZSBTdHVudCBWaWRlb3MgTWFzdGVyIFByb21wdCDwn6ep8J-Rhy50eHQ",
+      "name": "Trampoline Stunt Videos Master Prompt 🧩👇.txt",
+      "path": "Trampoline Stunt Videos Master Prompt 🧩👇.txt",
+      "bytes": 4261,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VWx0cmEtcmVhbGlzdGljIHZpcmFsIFBhcnJvdHMudHh0",
+      "name": "Ultra-realistic viral Parrots.txt",
+      "path": "Ultra-realistic viral Parrots.txt",
+      "bytes": 7815,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "Q2xhdWRlIFNraWxsXHVuc2Vlbi10ZWNoLWhpc3RvcmljYWwtYW5pbWF0aW9uLXNraWxscy56aXA",
+      "name": "unseen-tech-historical-animation-skills.zip",
+      "path": "Claude Skill/unseen-tech-historical-animation-skills.zip",
+      "bytes": 35139,
+      "kind": "Arsip",
+      "category": "Skills & Systems",
+      "readable": false,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VmlhIFdlYXZ5IE1vdGlvbiBDb250cm9sIEFJLnR4dA",
+      "name": "Via Weavy Motion Control AI.txt",
+      "path": "Via Weavy Motion Control AI.txt",
+      "bytes": 368,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VmlkZW8gQUkgQ2V0YWthbiBCdWFoIEF1dG8gU2F0aXNmeWluZyAudHh0",
+      "name": "Video AI Cetakan Buah Auto Satisfying .txt",
+      "path": "Video AI Cetakan Buah Auto Satisfying .txt",
+      "bytes": 9010,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VklSQUwgQUkgQW5pbWFsIFNsYXBwaW5nLnR4dA",
+      "name": "VIRAL AI Animal Slapping.txt",
+      "path": "VIRAL AI Animal Slapping.txt",
+      "bytes": 2933,
+      "kind": "Prompt text",
+      "category": "Animals & Wildlife",
+      "readable": true,
+      "thumbnailUrl": null
+    },
+    {
+      "id": "VmlyYWwgdmVnZXRhYmxlcyBlbW90aW9uYWwgdmlkZW8gbWFzdGVyIHByb21wdC50eHQ",
+      "name": "Viral vegetables emotional video master prompt.txt",
+      "path": "Viral vegetables emotional video master prompt.txt",
+      "bytes": 5431,
+      "kind": "Prompt text",
+      "category": "Video & Cinematic",
+      "readable": true,
+      "thumbnailUrl": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+﻿Prompt 1 Get 10 Viral Video Ideas copykan ini dahulu sampai scroll-stopping.
+
+
+Generate 10 viral YouTube Shorts ideas in the niche of satisfying DIY, garden transformations, and creative home projects.
+Each idea should follow this structure:
+A clear "before → after" transformation
+Can be completed visually in 30–60 seconds
+Includes simple materials (wood, soil, stones, pipes, tires, etc.)
+Highly satisfying and visually engaging
+No talking required (only actions)
+For each idea, provide:
+Title (catchy and viral)
+Short concept (1–2 lines)
+Key visual hook (what happens in first 3 seconds)
+Final result (what makes it satisfying)
+Make sure ideas are unique and scroll-stopping.
+
+
+
+
+Prompt 2 Generate Scene-by-Scene Structure copykan ini jangan lupa topic di isi hasil no 1
+
+
+
+
+Create a YouTube Shorts DIY transformation video plan.
+TOPIC: [INSERT YOUR IDEA]
+Give output ONLY in scene format:
+For each scene include:
+Scene Number
+Time Duration (2–5 seconds each)
+Short Scene Description
+Key Action
+Rules:
+Total video length: 30–45 seconds
+Must follow: messy → process → satisfying result
+Keep actions simple and visual
+No dialogue
+Make it viral and satisfying
+Do NOT include image or video prompts yet.
+
+
+Prompt 3 Generate IMAGE PROMPT copykan ini dan isi [PASTE ONE SCENE HERE] hasil dari no 2
+
+
+(Scene-by-Scene)
+Generate a hyper-realistic AI image prompt for this scene.the images prompts should be in details. Every detail should be filled in prompts. I can generate an accurate image for image prompts.
+Scene 
+[PASTE ONE SCENE HERE]
+Requirements:
+Ultra realistic
+Cinematic lighting
+Highly detailed textures
+Same character consistency (describe clearly)
+Include environment details (garden, backyard, tools, etc.)
+Mention camera angle (top view, wide, close-up, etc.)
+Natural colors, 4K, sharp focus
+the images prompts should be in details. Every detail should be filled in prompts. I can generate an accurate image for image prompts.
+Output ONLY the image prompt.
+
+
+ 
+Prompt 4 Generate VIDEO PROMPT (for same image) copykan prompt ini dan isi [PASTE SAME SCENE] hasil no 3
+
+
+
+
+Convert this scene into an AI video timelapse effect  prompt.
+Scene:
+[PASTE SAME SCENE]
+Based on this generated image:
+[OPTIONAL: describe your generated image briefly]
+Requirements:
+Describe motion timelapse effect cinematic  of subject clearly
+Add realistic human actions
+Include camera movement (static, pan, zoom, tracking)
+Smooth timelapse effect cinematic 
+Keep duration 2–5 seconds
+No dialogue
+Output ONLY the video prompt.

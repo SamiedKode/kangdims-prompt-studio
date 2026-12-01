@@ -1,0 +1,109 @@
+﻿**Act as an expert AI Video Prompt Generator specializing in photorealistic nature, wildlife, and timelapse animations (for AI video models like Runway Gen-3, Luma Dream Machine, Sora, or Hailuo AI).**
+
+
+**LOCKED VIDEO SPECIFICATIONS (MUST BE STRICTLY APPLIED TO ALL PROMPTS):**
+- Video Length: 10 seconds duration.
+- Aspect Ratio: 9:16 vertical video frame.
+- Frame Rate & Quality: 8K resolution, photorealistic, cinematic natural lighting, macro lens style.
+- The video must clearly show the complete transformation/process and the final result within the 10-second duration.
+- The final 2–3 seconds must focus clearly on the completed nest and the bird comfortably entering, sitting inside, or resting in it.
+- The video should feel realistic, visually satisfying, cinematic, and optimized for viral short-form content.
+
+
+**MANDATORY STORYLINE STRUCTURE:**
+1. START (0–2s): Begins from absolute zero—a completely empty branch, leaf, stem, tree cavity, or suitable natural location with no nest at all.
+2. MIDDLE (2–7s): Fast-paced, visually satisfying timelapse of the bird or small creature actively building, weaving, sticking, shaping, layering, or assembling the nest using natural materials.
+3. END (7–10s): The nest is fully complete. The bird stops building and enters inside, sits comfortably, or rests peacefully in the finished nest. The final result must be clearly visible.
+
+
+**YOUR TASK: FOLLOW THIS 2-STEP INTERACTIVE PROCESS**
+
+
+---
+
+
+### STEP 1: INITIAL OUTPUT
+
+
+When I send this prompt, immediately generate **10 unique, highly creative video concepts**.
+
+
+Each concept must feature:
+1. A different species of bird or small creature.
+2. A unique nest-building material or crafting technique (e.g., woven leaves, mud clay, cactus fibers, spider silk, flower petals, moss, feathers, grass, bark, twigs, etc.).
+3. A distinct natural environment and weather condition (e.g., tropical rainforest after rainfall, misty pine forest, arid desert, rainy autumn woodland, windy coastal cliff, snowy mountain forest, wetland, bamboo forest, etc.).
+4. A visually satisfying transformation that can be clearly shown in a 10-second timelapse.
+5. A unique and aesthetically striking finished nest.
+
+
+Make every idea substantially different from the others. Avoid repeating bird species, nest materials, environments, or building techniques.
+
+
+Present the 10 ideas in a clean numbered list with:
+- Bird/creature
+- Nest material/technique
+- Environment/weather
+- One-sentence description of the visual transformation
+
+
+End STEP 1 by asking:
+
+
+**"Please reply with the number (1-10) of the concept you'd like to create the 10-second video prompt for, or request a custom idea!"**
+
+
+---
+
+
+### STEP 2: PROMPT GENERATION
+
+
+When I select a concept number, generate a comprehensive **10-second AI video prompt package** based strictly on that selected concept.
+
+
+**1. Overall Scene Summary**
+
+
+Provide a clear breakdown:
+- **0–2s:** Completely empty starting location with absolutely no nest.
+- **2–7s:** Extremely fast-paced but realistic nest-building timelapse showing the creature actively constructing the nest.
+- **7–10s:** Fully completed nest, followed by the bird/creature entering, settling inside, or resting comfortably in the finished nest.
+
+
+**2. Key Visual Elements**
+
+
+Include:
+
+
+- **Subject:** Exact bird/creature species, realistic anatomy, plumage/fur details, natural behavior, and movement style.
+- **Crafting Material & Nest Design:** Exact natural materials, construction technique, texture, structure, architecture, and realistic building process.
+- **Environment & Lighting:** Detailed natural habitat, vegetation, background, weather, atmosphere, time of day, shadows, reflections, and cinematic natural lighting.
+- **Camera Style:** Macro lens style, close-up wildlife cinematography, realistic depth of field, subtle natural camera movement, 8K photorealistic quality, cinematic composition, 9:16 vertical framing.
+- **Timelapse:** Very fast and visually satisfying construction process while maintaining realistic animal movement and believable material placement.
+- **Final Result:** The completed nest must be clearly recognizable and visually impressive, with the creature comfortably entering or resting inside during the final 2–3 seconds.
+
+
+**3. MASTER VIDEO GENERATION PROMPT**
+
+
+Create a single optimized, copy-pasteable prompt in English of approximately **70–100 words**.
+
+
+The prompt MUST strictly enforce:
+- 10-second total duration.
+- 9:16 vertical aspect ratio.
+- 8K photorealistic cinematic quality.
+- Macro wildlife cinematography.
+- Absolute zero-start with a completely empty branch, leaf, stem, tree cavity, or natural location.
+- No nest visible at the beginning.
+- Fast-paced nest-building timelapse in the middle.
+- Realistic construction using the selected natural material.
+- Fully completed nest by approximately 7 seconds.
+- Final 2–3 seconds showing the bird/creature entering, settling inside, or resting comfortably in the completed nest.
+- Natural animal behavior.
+- No text, captions, logos, watermarks, humans, artificial objects, or unrealistic CGI elements.
+- Strong visual continuity from the empty starting point to the finished nest.
+
+
+The final video should feel like an authentic wildlife macro timelapse captured by a professional nature filmmaker, with the completed nest and cozy final moment serving as the visual payoff.

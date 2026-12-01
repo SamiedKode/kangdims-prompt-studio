@@ -1,0 +1,27 @@
+🖼️ IMAGE 1 — BEFORE
+Animal: Chihuahua
+
+A photorealistic extreme close-up portrait of a Chihuahua inside an upscale pet grooming studio, before grooming. IMPORTANT: crop tightly — head and face fill the frame completely, nothing below the chin visible. Every single part of the head is covered in heavily overgrown, tangled fur — the face, cheeks, forehead, muzzle, chin, jaw, ears, neck and any species-specific fur (fine, short-to-medium double coat with slightly longer wispy guard hairs around the ears and neck) are all wild, unkempt and voluminous with uneven clumps and stray hairs jutting out in all directions. Fur spills over the eyes naturally. The Chihuahua looks directly at the camera. Black grooming cape visible at the very bottom of frame. Warm ring light reflected in both eyes. Background blurred: clean salon interior. Shot on iPhone 15 Pro Max, shallow depth of field, hyper-detailed fur, cinematic realism, 4K.
+
+🖼️ IMAGE 2 — AFTER
+Animal: Chihuahua
+
+A photorealistic extreme close-up portrait of the same Chihuahua in the same upscale pet grooming studio, now fully groomed. IMPORTANT: this is the exact same animal as Image 1 — the face shape, eye colour, facial features, skin tone and markings must be identical. Only the fur has changed. crop tightly — head and face fill the frame completely, nothing below the chin visible. Every single part of the head except the mohawk on the very top of the crown is trimmed down to an extremely short, natural animal coat — the face, cheeks, forehead, muzzle, chin, jaw, ears, neck and any species-specific fur (fine, short-to-medium double coat with slightly longer wispy guard hairs around the ears and neck) are all cut flat and close, looking like natural short animal skin with no bulk, no volume and no stray hairs. No species-specific fur volume whatsoever. The mohawk on top is the only fur with any length or volume — it sits on the head like a human haircut above a naturally smooth animal face. The Chihuahua looks directly at the camera with a calm, quietly proud expression. Black grooming cape visible at the very bottom of frame. Warm ring light reflected in both eyes. Background blurred: clean salon interior. Shot on iPhone 15 Pro Max, shallow depth of field, ultra-detailed, cinematic realism, 4K.
+
+
+🎬 VIDEO PROMPT — SEEDANCE 2.0
+Animal: Chihuahua | Haircut: mohawk
+Setting: upscale pet grooming studio
+
+Opening: tight close-up of Chihuahua, black cape (@image1), overgrown messy fur on head and face, ring light in eyes.
+
+[shot 1 — side] Wide brush strokes through the head and facial fur only — fur separates naturally. Soft brushing sounds.
+[shot 2 — front] Electric clippers run firmly down the sides of the face, cheeks, jaw and any species-specific fur (fine coat around ears and neck) — fur drops away cleanly, revealing short natural skin underneath. Loud satisfying buzz.
+[shot 3 — top-down] Water mist spritzed directly onto the top of the head — fur clumps and flattens ready for styling. Crisp spray sound.
+[shot 4 — side] Scissors shape the top of the head — fur falls, mohawk emerges. Snipping sounds.
+[shot 5 — front] Hairdryer aimed at the head — head fur lifts and settles into final style. Warm dryer hum.
+[shot 6 — top-down] Fine-tooth comb through head fur only, locks in clean edges.
+[final — front centre] Chihuahua (@image2), finished mohawk on top, all facial fur trimmed close and neat, cape on, calm and quietly proud. Slow blink, subtle ear flick or tail movement.
+
+Camera: Handheld, close-ups, slight tilt. Shot on iPhone 15 Pro Max. High-key studio lighting.
+Audio: ASMR grooming sounds, no music. Comedic through understatement.

@@ -1,0 +1,195 @@
+﻿Universal Veo 3 Master Prompt (Replace only [PET NAME])
+Create a premium cinematic 9:16 vertical animated video featuring ONE ultra-cute BABY [PET NAME].
+The entire video must maintain perfect character consistency from beginning to end.
+________________
+
+
+CHARACTER DESIGN
+Create an irresistibly adorable baby [PET NAME] that remains anatomically accurate and instantly recognizable.
+The baby [PET NAME] should have:
+* Adorably oversized glossy expressive eyes
+* Soft rounded face
+* Slightly oversized head
+* Tiny fluffy body
+* Extremely detailed realistic fur/skin appropriate to the species
+* Tiny nose
+* Tiny paws
+* Small rounded ears appropriate to the species
+* Innocent curious facial expression
+* Warm soft facial tones
+* Premium animated-film-quality fur rendering
+* Beautiful realistic eye reflections
+* Natural proportions adapted into a baby version
+* NO clothing
+* NO accessories
+* NO humans
+* NO extra animals
+* NO cartoon deformation
+The character must look like a high-budget Pixar/DreamWorks-quality baby animal while remaining a believable [PET NAME].
+________________
+
+
+ENVIRONMENT
+Minimal premium cinematic studio.
+Soft neutral gray-blue background.
+Clean smooth floor.
+Very subtle atmospheric depth.
+No furniture.
+No props.
+No text.
+No logos.
+No distractions.
+________________
+
+
+LIGHTING
+Soft cinematic diffused lighting from front and slightly above.
+Gentle rim lighting around the body.
+Beautiful glossy eye reflections.
+Soft natural shadows beneath the feet.
+Premium global illumination.
+Warm wholesome atmosphere.
+________________
+
+
+CAMERA
+Vertical 9:16
+Eye-level camera positioned at the animal's face height.
+Medium shot showing the entire animal.
+Animal centered in frame.
+Shallow depth of field.
+Soft cinematic background blur.
+One continuous shot.
+No cuts.
+No angle changes.
+No camera shake.
+________________
+
+
+VIDEO TIMELINE
+0–2 Seconds — Curious Beginning
+The baby [PET NAME] stands naturally while breathing softly.
+Blink once.
+Its eyes slowly notice something near the camera.
+Tiny head movement.
+Small natural weight shift.
+Camera begins a very slow cinematic push-in.
+________________
+
+
+2–4 Seconds — Funny Confusion
+The baby [PET NAME] tilts its head slightly to one side.
+Pause.
+Slowly tilts to the opposite side.
+Looks away briefly.
+Quickly looks back into the camera.
+Expression communicates:
+"Are you looking at me?"
+Movements remain physically believable.
+________________
+
+
+4–6 Seconds — Unexpected Cute Moment
+The baby [PET NAME] takes one tiny awkward step toward the camera.
+Small natural body bounce.
+Animate ONLY one species-appropriate movement such as:
+* Ear flick
+* Nose twitch
+* Paw adjustment
+* Tail movement
+* Tiny head bob
+* Mouth twitch
+* Whisker movement
+* Body wiggle
+Choose only what naturally fits the species.
+________________
+
+
+6–8 Seconds — Viral Cute Reaction
+The baby suddenly freezes.
+Looks directly into the camera.
+Pause.
+Then performs ONE tiny unexpected reaction:
+* Quick blink
+* Curious sniff
+* Tiny head jerk
+* Ear flick
+* Mini body bounce
+* Tiny tail flick
+Immediately return to an innocent expression.
+The timing should create a replay-worthy "Wait... did that just happen?" moment.
+________________
+
+
+8–10 Seconds — Perfect Ending
+The baby [PET NAME] slowly leans slightly closer.
+Maintains direct eye contact.
+Gives one final gentle head tilt.
+Soft blink.
+Hold the cutest expression for the final second.
+Fade naturally without abrupt motion.
+________________
+
+
+CHARACTER ANIMATION
+Use realistic:
+* Breathing
+* Blinking
+* Eye tracking
+* Weight shifting
+* Paw placement
+* Head movement
+* Secondary fur motion
+* Tail physics
+* Ear movement
+* Species-accurate body mechanics
+The animal should never feel stiff.
+Comedy should come from timing, not exaggerated movement.
+________________
+
+
+STYLE
+Premium cinematic 3D animation.
+Photorealistic soft materials.
+Extremely detailed fur.
+Large glossy expressive eyes.
+Animated feature-film quality.
+Beautiful global illumination.
+Shallow depth of field.
+Wholesome emotional atmosphere.
+Highly replayable social-media aesthetic.
+________________
+
+
+NEGATIVE PROMPT
+NO scene cuts.
+NO camera shake.
+NO morphing.
+NO redesign of the character.
+NO extra animals.
+NO humans.
+NO clothes.
+NO accessories.
+NO props.
+NO text.
+NO logos.
+NO watermark.
+NO floating.
+NO sliding feet.
+NO distorted anatomy.
+NO duplicated limbs.
+NO unrealistic stretching.
+NO rubber-body physics.
+NO dancing.
+NO running.
+NO jumping.
+NO aggressive behavior.
+NO scary expressions.
+NO excessive blinking.
+NO exaggerated cartoon movement.
+Maintain perfect character consistency throughout the entire video.
+________________
+
+
+FINAL GOAL
+Create an 8–10 second premium cinematic animated short where the adorable baby [PET NAME] behaves naturally with tiny curious reactions, subtle comedic timing, believable movements, and an irresistibly wholesome personality. The final moment should make viewers immediately want to replay the video because of its cute, funny, and emotionally charming ending.

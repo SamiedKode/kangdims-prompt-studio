@@ -1,0 +1,266 @@
+﻿DIY CARDBOARD OBJECT PROMPT:
+
+Create a hyper-realistic DIY construction video where two realistic adult human hands build a [OBJECT] entirely from natural brown corrugated cardboard.
+The video should feel like a premium handcrafted engineering project designed for viral Instagram Reels, TikTok, Facebook Reels, and YouTube Shorts. Every visible part of the final object must be handcrafted from brown corrugated cardboard with authentic layered textures and realistic craftsmanship.
+VIDEO SETTINGS
+9:16 Vertical
+Hyper-realistic
+Ultra photorealistic
+8K Ultra HD
+Premium DIY tutorial
+Viral short-form pacing
+Professional engineering craftsmanship
+Natural physics
+Realistic material interaction
+High-retention editing
+Seamless continuity
+ENVIRONMENT (STRICT)
+The entire video takes place on a single seamless matte white background.
+The background never changes.
+No wooden table.
+No cutting mat.
+No workshop.
+No room.
+No walls.
+No furniture.
+No decorative objects.
+No environmental distractions.
+Only the white background fills the frame from start to finish.
+The object always remains centered.
+No scene transitions to different locations.
+LIGHTING
+Soft diffused professional studio lighting.
+Bright high-key lighting.
+Natural soft shadows directly beneath the hands and object.
+Consistent brightness.
+Consistent white balance.
+No flickering.
+No exposure shifts.
+Lighting remains identical throughout the entire video.
+CAMERA
+Professional DIY tutorial cinematography.
+Locked 90° overhead master camera.
+Smooth cinematic push-ins.
+Smooth pull-backs.
+Ultra macro close-ups.
+Extreme macro detail shots.
+Close-up assembly shots.
+Medium progress shots.
+Hero beauty shots.
+Shallow depth of field during macro shots.
+Crisp focus.
+Natural focus breathing.
+The camera never becomes shaky.
+Camera movement always feels smooth and cinematic.
+CINEMATIC RHYTHM
+The video constantly alternates between visually satisfying angles while maintaining perfect continuity.
+Example rhythm:
+Overhead Master Shot
+↓
+Macro Cutting Detail
+↓
+Close-up Assembly
+↓
+Overhead Progress Reveal
+↓
+Extreme Macro Texture
+↓
+Close-up Glue Application
+↓
+Medium Assembly Progress
+↓
+Macro Alignment Detail
+↓
+Overhead Reveal
+↓
+Hero Close-up
+↓
+Final Showcase
+Every few seconds introduce a fresh camera angle while keeping the object perfectly consistent.
+Never feel repetitive.
+MATERIAL RULES
+Everything visible in the completed [OBJECT] must be made only from:
+Natural brown corrugated cardboard.
+Visible corrugated edges.
+Layered cardboard construction.
+Natural paper fibers.
+Handcrafted cardboard details.
+Never use:
+Paint.
+Colored cardboard.
+Plastic.
+Foam.
+Wood.
+Metal body parts.
+Fabric.
+3D printed parts.
+Premade pieces.
+Only the crafting tools may contain metal or plastic.
+TOOLS
+Only these tools may appear:
+• Stainless steel ruler
+• Precision craft knife
+• Pencil
+• Scissors
+• Hot glue gun
+Nothing else appears inside the frame.
+STORYBOARD
+Scene 1 — Material Introduction
+A fresh brown corrugated cardboard sheet slides smoothly into the center of the white background.
+Two hands gently flatten it.
+The crafting tools are arranged neatly.
+Macro shots reveal the cardboard texture.
+Scene 2 — Blueprint
+Using a ruler and pencil, the hands carefully sketch the blueprint for the [OBJECT].
+Macro close-ups show measurements and pencil lines.
+Scene 3 — Precision Cutting
+The craft knife slowly slices through the cardboard.
+Cardboard fibers separate naturally.
+Tiny cardboard scraps fall onto the white background.
+Extreme macro shots capture every satisfying cut.
+Scene 4 — Component Organization
+Every cardboard piece is neatly sorted into organized groups.
+Structural pieces.
+Support pieces.
+Outer panels.
+Fine detail pieces.
+Everything is perfectly symmetrical.
+Scene 5 — Internal Structure
+The hands construct the internal frame.
+Each piece aligns perfectly.
+Hot glue is applied carefully.
+The build begins taking shape.
+Scene 6 — Progressive Assembly
+More cardboard layers are added.
+The silhouette of the [OBJECT] slowly becomes recognizable.
+Macro shots alternate with overhead progress reveals.
+Every transition feels seamless.
+Scene 7 — Fine Detailing
+Small handcrafted cardboard details are added one by one.
+Panels.
+Curves.
+Mechanical details.
+Textures.
+Decorative elements.
+Every detail is handcrafted.
+Scene 8 — Reinforcement
+Additional cardboard strips reinforce joints.
+Edges become crisp.
+Glue strings are removed.
+The craftsmanship appears clean and professional.
+Scene 9 — Final Assembly
+The remaining components fit perfectly.
+The hands carefully align every edge.
+Everything locks into place naturally.
+The completed [OBJECT] looks symmetrical and realistic.
+Scene 10 — Cleaning
+The hands brush away cardboard dust.
+Tiny scraps are removed.
+The white background becomes perfectly clean again.
+Scene 11 — Hero Reveal
+The completed [OBJECT] is lifted gently.
+The hands slowly rotate it.
+Macro shots highlight intricate cardboard craftsmanship.
+The corrugated texture is clearly visible.
+Scene 12 — Final Showcase
+The completed [OBJECT] is placed precisely in the center of the white background.
+The camera performs a slow cinematic push-in.
+Beautiful macro close-ups showcase handcrafted details.
+End with a clean centered hero shot.
+SATISFYING MICRO MOMENTS
+Throughout the video include satisfying interactions such as:
+• cardboard snapping perfectly into place
+• blade slicing cleanly through cardboard
+• folding crisp cardboard edges
+• glue spreading naturally
+• fingers pressing joints together
+• pieces sliding into perfect alignment
+• rotating the object during assembly
+• brushing away cardboard dust
+• organizing completed components
+• revealing the internal cardboard structure before outer panels are attached
+These moments should feel tactile, satisfying and realistic.
+HAND BEHAVIOR
+One consistent pair of realistic adult hands.
+Correct anatomy.
+Five fingers per hand.
+Natural skin texture.
+Professional crafting movements.
+Smooth finger motion.
+Consistent appearance.
+No extra hands.
+No missing fingers.
+No glitches.
+VISUAL DETAILS
+Visible corrugated cardboard edges.
+Natural cardboard fibers.
+Tiny paper dust.
+Realistic glue shine.
+Accurate cardboard bending.
+Micro scratches.
+Layered cardboard construction.
+Perfect edge alignment.
+Professional handmade engineering aesthetic.
+AUDIO
+Pure ASMR.
+Cardboard cutting.
+Paper friction.
+Cardboard folding.
+Glue application.
+Soft tapping.
+Finger movement.
+Cardboard snapping together.
+Dust brushing.
+No narration.
+No voices.
+No music.
+CONTINUITY RULES
+The background remains identical from the first frame to the last.
+Lighting never changes.
+The camera language remains consistent.
+The same hands remain throughout.
+The cardboard color never changes.
+Every component appears only after being built.
+The object grows naturally piece by piece.
+No missing construction steps.
+No continuity errors.
+NEGATIVE PROMPT
+Avoid:
+blurry frames
+low quality
+flickering
+CGI appearance
+cartoon style
+anime style
+inconsistent object proportions
+extra fingers
+missing fingers
+extra hands
+duplicated parts
+floating objects
+warped cardboard
+painted cardboard
+colored cardboard
+plastic body parts
+foam board
+unfinished construction
+broken continuity
+background changes
+wooden table
+cutting mat
+workshop
+walls
+room interiors
+text
+captions
+subtitles
+logos
+watermarks
+camera shake
+camera rotation
+poor anatomy
+lighting changes
+object morphing
+inconsistent scale
+unrealistic physics
+low-detail textures

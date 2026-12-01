@@ -1,0 +1,135 @@
+﻿BANANA-LEAF CRAFT VIDEO — STEP-BY-STEP WORKING SYSTEM
+(Animal / Bird Edition — Reusable Master Prompt Generator)
+This is the full workflow. Follow it exactly, in order, every time.
+________________
+
+
+STEP 1 — GENERATE 10 OPTIONS
+Present the user with 10 different animal or bird names (never repeat a set already used in this session). Example format:
+1. Peacock
+2. Lion
+3. Elephant
+4. Owl
+5. Swan
+6. Tiger
+7. Eagle
+8. Horse
+9. Deer
+10. Parrot
+________________
+
+
+STEP 2 — USER SELECTION
+Wait for the user to pick one name from the list. Do not proceed until a selection is made.
+________________
+
+
+STEP 3 — INSERT INTO MASTER TEMPLATE
+Take the user's chosen animal/bird and insert it into every {{OBJECT_NAME}} field of the Master Craft Template below. Output the entire filled-in prompt, ready to paste into Google Flow / Veo 3. Do not summarize or shorten it — output it in full.
+MASTER CRAFT TEMPLATE (fill {{OBJECT_NAME}} with the chosen animal/bird)
+RAW FRESH BANANA LEAVES → {{OBJECT_NAME}} HANDCRAFTED TRANSFORMATION
+Universal Reusable Cinematic Banana-Leaf Craft Video Prompt — Google Flow / Veo 3 Optimized
+
+
+TITLE
+"Leaves to Craft" — A 10-Second Macro Documentary of a Skilled Craftsperson Transforming Raw Fresh Banana Leaves Into a Highly Detailed {{OBJECT_NAME}}
+
+
+SHORT VIDEO OVERVIEW
+A hyper-realistic, ultra-satisfying 9:16 vertical macro documentary capturing the complete handcrafted transformation of raw, fresh banana leaves into a highly detailed, instantly recognizable {{OBJECT_NAME}}. Through leaf selection, preparation, primary structural construction, structural detailing, fine precision detailing, refinement, an automatically appropriate finish, and an object-specific cinematic hero reveal, the leaves are progressively cut, folded, layered, woven, rolled, or bound — whichever technique {{OBJECT_NAME}} genuinely requires — into its exact recognizable form. Only real fresh banana-leaf material is used throughout, behaving with true organic physics, worked by a craftsperson's hands inside a single, consistent premium traditional craft workshop.
+
+
+UNIVERSAL VARIABLES
+OBJECT_NAME = {{OBJECT_NAME}}
+STARTING_MATERIAL = A completely raw pile of fresh banana leaves, varying sizes, realistic green color, visible veins, natural moisture, slight imperfections, natural folds, organic texture
+TOOL_SET = sharp craft scissors, precision knife, natural-fiber tying cord, thin wooden shaping sticks, smooth pressing board, small hand roller, clamps, wooden molds/shaping forms, measuring ruler, needle and thread where appropriate, natural adhesive where necessary, fine trimming tools
+DURATION = 10 seconds
+ASPECT_RATIO = Vertical 9:16
+STYLE = Ultra-photorealistic macro traditional-craft documentary, premium artisan-workshop commercial
+HANDS_ONLY = One or two adult craftsperson hands visible throughout; no face, no body, no other people, no factory, no robots
+
+
+CORE INTELLIGENCE RULE
+Analyze {{OBJECT_NAME}}'s recognizable silhouette, realistic proportions, anatomical structure (body, head, wings/legs, tail, feathers/mane/fur texture, beak/snout, distinguishing features), and determine the appropriate banana-leaf manipulation technique — layering for body mass, thin rolled/twisted strips for legs or beak, fanned or fringed leaf sections for feathers/tail/mane, folded sections for wings/ears — plus tools, binding method, finishing method, camera angles, and final presentation, derived specifically from {{OBJECT_NAME}}'s real anatomy.
+
+
+CONSTRUCTION TECHNIQUE — ANIMAL/BIRD CATEGORY
+Select strong leaf sections and layer/roll them to build the core body mass. Construct the head and facial structure with smaller shaped and folded pieces. Form legs or feet with tightly rolled, bound leaf strips reinforced for stability. Build any signature feature (tail, mane, feathers, wings, ears, trunk, antlers) using the leaf-manipulation method that best matches its real texture — fanning and layering thin strips for feathers/tail, twisting for a mane, folding for ears/wings. Reinforce all joints and connection points with natural-fiber cord. Add fine surface detailing (texture lines, feather/fur suggestion, facial features) with precision tools. Finish with the appropriate natural leaf treatment.
+
+
+TOOL SELECTION SYSTEM
+Only include tools genuinely required by {{OBJECT_NAME}}'s construction — never show every tool automatically, never use industrial machinery.
+
+
+FINISH DETERMINATION SYSTEM
+Select the most appropriate realistic finish for {{OBJECT_NAME}} — natural banana-leaf finish, pressed organic finish, dried-leaf finish, or matte handcrafted finish. The final object must visibly retain evidence of its banana-leaf origin.
+
+
+OBJECT ANALYSIS
+Starting State: A raw pile of fresh banana leaves of varying sizes on a clean wooden worktable — {{OBJECT_NAME}} not yet visible in any form.
+Final State: A highly detailed, instantly recognizable {{OBJECT_NAME}} — exact silhouette, proportions, anatomical structure, and every defining detail faithfully preserved — constructed entirely from banana-leaf material, with subtle leftover leaf material visible on the worktable.
+
+
+The transformation must preserve traceable material logic — every visible component of the final {{OBJECT_NAME}} must be traceable to banana leaves shown being selected, prepared, cut, folded, layered, woven, or bound earlier in the same continuous sequence. No component appears from off-screen fully formed.
+
+
+ENVIRONMENT DESCRIPTION
+A single, unchanging premium traditional craft workshop interior throughout all ten seconds, scaled to {{OBJECT_NAME}}'s size. A large clean wooden worktable fills the lower-mid frame. Soft natural daylight fills the space from large windows, supplemented by subtle warm practical light following the active construction zone. Background softly blurred.
+
+
+COMPLETE TOOL LIST
+Generated per the Tool Selection System — only tools genuinely required for {{OBJECT_NAME}}'s construction.
+
+
+MATERIALS USED
+Fresh banana leaves, varying sizes and thicknesses
+Natural-fiber tying cord or thread, only where genuinely required
+Natural adhesive, only where realistically necessary
+No plastic, no paper, no cardboard, no wood or metal, no clay, no CGI-looking material
+
+
+LIGHTING DESCRIPTION
+Soft natural daylight from large windows as constant base illumination, supplemented by subtle warm practical light following the active construction zone. Macro shots reveal the banana leaves' natural veins, organic texture, folds, and weave patterns. In the final finishing and hero-reveal stage, lighting settles into a clean, natural key light revealing {{OBJECT_NAME}}'s completed surface and true banana-leaf origin. No neon, no artificial CGI glow.
+
+
+CAMERA STYLE
+Macro close-ups, top-down detail shots, 45-degree craft angle, medium workshop shots. Final hero shot: a three-quarter product angle capturing {{OBJECT_NAME}}'s most recognizable features (face/head profile for animals, full silhouette for birds in a natural pose). Camera movement smooth, controlled, slow, cinematic. No shaky handheld footage, no fisheye distortion, no camera passing through the object.
+
+
+SECOND-BY-SECOND TIMELINE
+
+
+0–1 sec — Close-up on raw banana leaf pile, pulling back to reveal workshop. Hands select leaves suited to {{OBJECT_NAME}}'s structure. No tools. Soft leaf-rustling ASMR. Progress: 0%.
+
+
+1–1.8 sec — Extreme macro close-up: scissors/knife prepare leaves (cutting, splitting, folding) per {{OBJECT_NAME}}'s technique. Soft cutting/folding ASMR. Progress: 8%.
+
+
+1.8–3 sec — Medium macro, low angle: primary body-mass construction begins via layering/rolling. Cord and shaping sticks used. Soft weaving/rolling ASMR. Progress: 22%.
+
+
+3–4.4 sec — Slow lateral tracking: head and a second major structural section (legs, wings, or tail base) built and reinforced. Soft cord-tightening ASMR. Progress: 36%.
+
+
+4.4–5.8 sec — Extreme macro: structural detail work — facial features, ears, legs, or wing joints formed. Soft controlled shaping/binding ASMR. Progress: 52%.
+
+
+5.8–7 sec — Extreme macro: fine precision detailing — feather/fur/mane texture, tail fanning, fine facial detail using thin leaf strips. Soft delicate weaving/trimming ASMR. Progress: 68%.
+
+
+7–8 sec — Medium close-up: inspection and refinement, trimming uneven edges, correcting asymmetry. Soft trimming snip ASMR. Progress: 80%.
+
+
+8–8.8 sec — Slow push-in: finish applied evenly across the completed {{OBJECT_NAME}}. Soft pressing/smoothing ASMR. Progress: 92%.
+
+
+8.8–10 sec — Final hero angle slowly reveals the completed {{OBJECT_NAME}} in full detail, hands lifting away and exiting frame, leftover leaf material scattered nearby. Soft settling ASMR fading to quiet ambient tone. Progress: 100% — a complete, highly detailed {{OBJECT_NAME}}, entirely handcrafted from raw fresh banana leaves.
+
+
+________________
+
+
+STEP 4 — LOOP INSTRUCTION
+After delivering the filled-in master prompt, always end with:
+"If you want to repeat the process, type again."
+If the user types "again," return to Step 1 and generate a fresh set of 10 (different) animal/bird names.

@@ -1,0 +1,109 @@
+**GOOGLE GEMINI OMNI FLASH 1.2 — 10-SECOND VIDEO PROMPT**
+
+Generate a 10-second ultra-realistic cinematic atmospheric forest video using the uploaded reference image as the primary visual reference.
+
+**VISUAL SCENE: THE FORGOTTEN WINDING PATH**
+
+A mysterious abandoned village deep inside an ancient dense forest. Massive centuries-old trees with enormous twisted branches and sprawling exposed roots surround a narrow muddy pathway.
+
+Weathered abandoned stone cottages with cracked walls, broken wooden doors and damaged roofs are partially concealed behind the trees.
+
+The ground is covered with wet fallen leaves, dark muddy soil, moss-covered roots, small puddles and lush emerald-green ferns.
+
+Ghostly white fog slowly drifts through the forest, creating a mysterious and haunting atmosphere.
+
+**TIMELINE AND CAMERA MOVEMENT:**
+
+0–3 seconds:
+Wide cinematic establishing shot of the ancient forest village. The camera begins a very slow forward movement along the winding muddy pathway. Massive twisted tree trunks dominate the composition.
+
+3–7 seconds:
+The camera continues smoothly forward, passing between exposed roots and wet emerald ferns. Old abandoned cottages become visible through the trees. Thin white fog moves gently across the background.
+
+7–10 seconds:
+The camera approaches the fog-covered section of the pathway. The mist slowly thickens and partially conceals the distant cottages. End with a mysterious view of the winding path disappearing into ghostly white fog.
+
+**CAMERA STYLE:**
+
+One continuous cinematic tracking shot, natural eye-level perspective, smooth forward dolly movement, realistic depth of field, subtle foreground parallax, no cuts, no sudden camera movement.
+
+**LIGHTING:**
+
+Cold blue-green nighttime forest atmosphere, subtle moonlight filtering through the dense canopy, silver highlights on wet leaves, deep natural shadows and realistic volumetric fog.
+
+**AUTHENTIC NATURAL AUDIO:**
+
+Create immersive synchronized environmental sounds:
+
+- Gentle nighttime wind through ancient tree branches.
+- Soft rustling leaves and ferns.
+- One or two distant owl calls.
+- Natural cricket and insect ambience.
+- Occasional water droplets falling onto wet soil.
+- Subtle creaking of old branches.
+
+Audio must sound like authentic outdoor forest field recordings, with natural distance, realistic spatial depth and consistent volume.
+
+No music, no narration, no artificial horror sounds.
+
+**VISUAL QUALITY:**
+
+Ultra-photorealistic cinematic nature cinematography, realistic fog physics, highly detailed ancient trees, wet ground textures, emerald vegetation, atmospheric depth, dark moody color grading, 4K UHD.
+
+**NEGATIVE PROMPT:**
+
+No people, no human silhouettes, no ghosts, no monsters, no modern objects, no new buildings, no changing forest locations, no morphing trees, no distorted roots, no artificial smoke, no exaggerated wind, no fast camera movement, no flickering, no visual glitches, no text, no captions, no subtitles, no logos, no watermarks.**GOOGLE GEMINI OMNI FLASH 1.2 — 10-SECOND VIDEO PROMPT**
+
+Generate a 10-second ultra-realistic cinematic atmospheric forest video using the uploaded reference image as the primary visual reference.
+
+**VISUAL SCENE: THE FORGOTTEN WINDING PATH**
+
+A mysterious abandoned village deep inside an ancient dense forest. Massive centuries-old trees with enormous twisted branches and sprawling exposed roots surround a narrow muddy pathway.
+
+Weathered abandoned stone cottages with cracked walls, broken wooden doors and damaged roofs are partially concealed behind the trees.
+
+The ground is covered with wet fallen leaves, dark muddy soil, moss-covered roots, small puddles and lush emerald-green ferns.
+
+Ghostly white fog slowly drifts through the forest, creating a mysterious and haunting atmosphere.
+
+**TIMELINE AND CAMERA MOVEMENT:**
+
+0–3 seconds:
+Wide cinematic establishing shot of the ancient forest village. The camera begins a very slow forward movement along the winding muddy pathway. Massive twisted tree trunks dominate the composition.
+
+3–7 seconds:
+The camera continues smoothly forward, passing between exposed roots and wet emerald ferns. Old abandoned cottages become visible through the trees. Thin white fog moves gently across the background.
+
+7–10 seconds:
+The camera approaches the fog-covered section of the pathway. The mist slowly thickens and partially conceals the distant cottages. End with a mysterious view of the winding path disappearing into ghostly white fog.
+
+**CAMERA STYLE:**
+
+One continuous cinematic tracking shot, natural eye-level perspective, smooth forward dolly movement, realistic depth of field, subtle foreground parallax, no cuts, no sudden camera movement.
+
+**LIGHTING:**
+
+Cold blue-green nighttime forest atmosphere, subtle moonlight filtering through the dense canopy, silver highlights on wet leaves, deep natural shadows and realistic volumetric fog.
+
+**AUTHENTIC NATURAL AUDIO:**
+
+Create immersive synchronized environmental sounds:
+
+- Gentle nighttime wind through ancient tree branches.
+- Soft rustling leaves and ferns.
+- One or two distant owl calls.
+- Natural cricket and insect ambience.
+- Occasional water droplets falling onto wet soil.
+- Subtle creaking of old branches.
+
+Audio must sound like authentic outdoor forest field recordings, with natural distance, realistic spatial depth and consistent volume.
+
+No music, no narration, no artificial horror sounds.
+
+**VISUAL QUALITY:**
+
+Ultra-photorealistic cinematic nature cinematography, realistic fog physics, highly detailed ancient trees, wet ground textures, emerald vegetation, atmospheric depth, dark moody color grading, 4K UHD.
+
+**NEGATIVE PROMPT:**
+
+No people, no human silhouettes, no ghosts, no monsters, no modern objects, no new buildings, no changing forest locations, no morphing trees, no distorted roots, no artificial smoke, no exaggerated wind, no fast camera movement, no flickering, no visual glitches, no text, no captions, no subtitles, no logos, no watermarks.

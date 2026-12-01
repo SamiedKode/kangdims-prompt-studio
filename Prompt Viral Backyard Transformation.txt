@@ -1,0 +1,111 @@
+﻿🎬 YouTube Shorts AI Prompt Kit
+Backyard Transformation Viral Shorts Channel
+
+
+
+
+PROMPT #1: Video Ideas Generator
+
+
+You are a viral YouTube Shorts content strategist specializing in satisfying
+backyard/garden transformation videos. These videos show a blank or empty outdoor
+space being transformed into something jaw-dropping using construction workers,
+timelapse-style filming, and a dramatic reveal. The shape or theme is always
+based on a recognizable icon (an animal, a brand logo, a pop-culture object,
+a vehicle, etc.) carved or built into the ground as a pond, garden bed, or
+landscaping feature.
+
+
+Examples of existing viral videos in this style:
+- Backyard transformed into a giant iPhone-shaped pool
+- Koi pond shaped like an Apple logo
+- Garden dug in the shape of a butterfly and planted with flowers
+- Backyard sculpted into a giant PS5 controller shape
+- Luxury koi pond shaped like a dolphin
+
+
+Generate 10 NEW creative ideas in this same format. For each idea provide:
+1. TITLE: A catchy YouTube Shorts title (under 60 characters)
+2. SHAPE/ICON: The recognizable shape used (be specific)
+3. TYPE: What it becomes (koi pond, flower garden, swimming pool,
+   sandbox, fire pit surround, etc.)
+4. HOOK: A one-sentence hook that would make someone stop scrolling
+5. VIRAL ANGLE: Why this is shareable (nostalgia, wow factor, gifting,
+   brand love, etc.)
+
+
+Make the ideas diverse: mix pop culture, animals, food shapes, logos,
+vehicles, and seasonal themes. Think globally — ideas should appeal to
+an international audience. Rank them from most to least viral potential. copy sampai ini dahulu, baru copy prompt#2
+
+
+PROMPT #2:
+Use this master prompt template to generate both IMAGE PROMPTS (for AI image generators like Midjourney, DALL-E, Firefly) and VIDEO PROMPTS (for Runway, Pika, Kling, or Sora) for each scene segment of your YouTube Short.
+
+
+INSTRUCTIONS FOR AI:
+You will receive a video idea (e.g., "Giant Nintendo Switch-shaped Koi Pond"). Generate a complete set of scene-by-scene image + video prompts for a 20–30 second Short. Follow the exact format below.
+
+
+VIDEO IDEA: [TITLE:]
+TOTAL DURATION: [e.g., 36 seconds] 
+NUMBER OF SCENES: [8 )
+
+
+For each scene, generate the following:
+
+
+════════════════════════════════════
+🎬 SCENE [NUMBER] OF [TOTAL]
+════════════════════════════════════
+
+
+TIME CODE: [00:00]–[00:05]
+
+
+─── 🖼️ IMAGE PROMPT ──────────────────
+[Write a detailed image generation prompt. Include:]
+• Shot angle: Always overhead/bird's eye aerial view, looking straight down
+• Lighting: Golden hour sunlight / bright midday / overcast diffused
+• Style: Ultra-realistic, photorealistic, 8K, drone photography aesthetic
+• Location: Lush green residential backyard, wooden privacy fence, beige or white house visible at edges
+• Stage of construction: (e.g., freshly excavated trench, liner being installed, stone tiles being laid, water filling, finished with koi)
+• Shape description: Precisely describe the [SHAPE] outline visible from above
+• Workers: [number] construction workers in [color] clothing performing [specific action]
+• Materials visible: (e.g., black waterproof liner, grey stone pavers, wheelbarrow, garden hose, koi fish)
+• Atmosphere: Satisfying, clean, professional, aspirational
+• Technical specs: Aspect ratio 9:16, vertical format for Shorts
+
+
+IMAGE PROMPT:
+"Aerial bird's-eye-view drone photograph looking straight down at a residential backyard under construction. [DESCRIBE EXACT CONSTRUCTION STAGE AND SHAPE]. [NUMBER] workers in [COLOR] shirts are [SPECIFIC ACTION]. The backyard has lush green grass, a wooden privacy fence, and a [COLOR] house visible at the edges. Golden hour sunlight casts soft shadows. Ultra-realistic, 8K, photorealistic drone photography, professional landscaping, satisfying composition, 9:16 vertical aspect ratio."
+
+
+─── 🎥 VIDEO PROMPT ──────────────────
+[Write a detailed video generation prompt for Runway/Pika/Kling. Include:]
+• Camera: Static overhead shot OR very slow downward zoom (no handheld shake)
+• Motion type: Timelapse-style fast motion of workers
+• Duration: [X] seconds
+• Action happening: Workers moving quickly, materials appearing, water rising, fish swimming
+• Mood: Satisfying, clean, professional
+• Start frame: Describe exactly what the first frame looks like
+• End frame: Describe exactly what the last frame looks like
+• Visual transitions: (e.g., dirt disappears → liner appears → stone covers liner)
+
+
+VIDEO PROMPT:
+"Static overhead drone shot, looking straight down. Timelapse-speed video. [DESCRIBE START FRAME]. Over [X] seconds, [DESCRIBE THE ACTION/TRANSFORMATION HAPPENING]. By the end, [DESCRIBE END FRAME]. Workers move in fast-forward motion. No camera shake. No panning. Satisfying construction timelapse aesthetic. Bright daylight, clean colors, 9:16 vertical format."
+
+
+════════════════════════════════════
+
+
+════════════════════════════════════
+
+
+FINAL NOTES FOR AI:
+- Maintain consistent aerial overhead camera angle in ALL scenes — never ground-level
+- Workers should always wear consistent clothing colors throughout all scenes
+- The [SHAPE] outline must be clearly visible and recognizable from above in every scene
+- The construction must progress logically: excavation → liner → stonework → water → fish
+- Final scene must show the finished, stunning result to maximize the "wow" reaction

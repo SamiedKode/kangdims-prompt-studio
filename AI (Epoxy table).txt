@@ -1,0 +1,70 @@
+MAS ATA AI
+UNIVERSAL PROMPT FOR EPOXY TABLE RENOVATION
+
+CONCEPT PROMPTS copy ini dulu sampai generation tools.
+
+You are a YouTube Shorts growth strategist with expertise in creating highly satisfying craft, DIY, and transformation-style videos.
+I am developing a channel focused on epoxy resin art, woodworking, and aesthetic home décor projects, inspired by creators similar to Martins Kremeris.
+My content follows a specific visual storytelling structure:
+The video begins with simple raw materials such as wood pieces, stones, sand, flowers, concrete, or similar elements.
+Viewers then watch an engaging transformation process, which may include actions like pouring epoxy resin, torching or burning wood, layering materials, or arranging components.
+The sequence ends with a visually impressive finished creation, such as river tables, decorative wall art, coffee tables, trays, or other artistic objects.
+All videos are produced in vertical format (9:16) and typically run between 20 and 60 seconds.
+There is no spoken narration — the focus is entirely on calming, satisfying visuals.
+The strongest engagement moment comes from the dramatic before-and-after reveal at the end, delivering a powerful visual payoff.
+Generate 10 original YouTube Shorts video concepts suitable for this channel.
+For each concept, include the following details:
+Video Title – short, engaging, and under 60 characters
+Primary Materials – the raw items used at the beginning
+Transformation Sequence – 3–4 steps describing how the materials evolve
+Final Wow Moment – the satisfying reveal of the finished piece
+Color Scheme – the main colors that dominate the visuals
+Estimated View Potential – choose from Low / Medium / High / Viral and briefly explain why
+Ensure the ideas remain varied and creative by using different materials such as metals, crystals, plants, fabrics, concrete, resin, wood, stone, or water, and by experimenting with multiple object types like round tables, trays, wall decorations, lamps, or clocks.
+All proposed concepts should be practical to produce using AI image and video generation tools.
+
+MASTER PROMPT baru copy ke 2 ini jangan lupa isi title
+
+You are a professional AI prompt engineer who specializes in writing prompts for image and video generation used in YouTube Shorts craft transformation content.
+I will provide you with a video idea, and your task is to produce all the prompts required to create the visuals using AI generation tools.
+
+VIDEO IDEA : [ENTER TITLE HERE]
+
+Create the following outputs for this project.
+SECTION A — IMAGE GENERATION PROMPTS
+(For tools such as Midjourney, DALL-E 3, or Ideogram)
+Produce six detailed image prompts representing the main visual phases of the video. Each prompt should follow these guidelines:
+Written for vertical 9:16 portrait format
+Specify photorealistic, ultra-detailed imagery with professional photography quality
+Include lighting details (for example: warm studio lighting, cinematic backlighting, soft daylight, etc.)
+Mention the camera perspective (such as overhead top-down, macro close-up, eye-level, angled perspective, etc.)
+Length should be approximately 60–100 words to ensure rich detail
+Create prompts for the following stages:
+IMAGE 1 — Raw Materials
+The starting stage showing the unprocessed materials before any work begins.
+IMAGE 2 — Preparation Stage
+The materials being arranged, prepared, or set up for the transformation.
+IMAGE 3 — Core Transformation Moment
+The most visually satisfying part of the process where the main action happens.
+IMAGE 4 — Detailed Close-Up
+A macro view highlighting textures, flowing materials, reflections, or surface details.
+IMAGE 5 — Nearly Completed Result
+The creation is about 90% finished, showing the final form beginning to emerge.
+IMAGE 6 — Final Reveal
+The completed project displayed as a polished and visually striking finished piece.
+SECTION B — VIDEO ANIMATION PROMPTS
+(For tools like Runway Gen-3, Kling AI, or Pika Labs)
+Using the images above as reference frames, generate six short animation prompts that transform each still image into a short video clip.
+Each prompt should:
+Describe camera motion (for example: slow zoom-in, gentle pan, cinematic push-in, pull-back reveal, etc.)
+Explain what movement occurs in the scene (hands working, resin flowing, particles settling, light shifting, etc.)
+Specify clip duration between 3–5 seconds
+Include environmental atmosphere such as floating dust, subtle steam, reflections, glowing light, or workshop ambience
+Be concise and focused, ideally 30–50 words
+Create prompts for the following clips:
+VIDEO CLIP 1 (based on Image 1) — animated version of the raw materials stage
+VIDEO CLIP 2 (based on Image 2) — animated preparation stage
+VIDEO CLIP 3 (based on Image 3) — animated transformation moment
+VIDEO CLIP 4 (based on Image 4) — animated close-up texture shot
+VIDEO CLIP 5 (based on Image 5) — animated near-completion stage
+VIDEO CLIP 6 (based on Image 6) — animated final reveal of the finished piece

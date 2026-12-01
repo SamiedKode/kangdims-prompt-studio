@@ -1,0 +1,9 @@
+# Local credentials and machine-specific files
+local-app/CARA-PENGGUNAAN.txt
+.env
+.env.*
+
+# Runtime and generated local artifacts
+node_modules/
+local-app/.cache/
+omp-windows-x64.exe

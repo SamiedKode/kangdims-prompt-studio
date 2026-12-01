@@ -1,0 +1,17 @@
+﻿PROMPT CARA MEMBUAT DRAMA CHINA & INDONESIA
+
+
+Prompt 1:
+Buatkan 10 ide judul drama AI Indonesia/China yang menarik, penuh emosi, konflik kuat, dan plot twist mengejutkan. Ending harus mengharukan atau membuat penonton puas. Sertakan ringkasan singkat setiap cerita. Saya ingin memilih satu ide terlebih dahulu. 
+
+
+Prompt 2:
+Saya pilih cerita nomor [....]. Buatkan alur drama berdurasi [90 detik/2 menit/3 menit], dibagi menjadi scene berdurasi [10/16 detik]. Buat hook kuat, dialog padat, konflik emosional, plot twist, dan ending berkesan. Semua dialog wajib Bahasa Indonesia. 
+
+
+Prompt 3: 
+Berdasarkan cerita tadi, buatkan gambar semua karakter dan lokasi. Karakter: setiap orang dibuat terpisah, tampak seluruh badan, wajah realistis, pakaian sesuai peran. Lokasi: setiap tempat dibuat terpisah, tanpa manusia, tampilkan lingkungan secara luas. Gunakan gaya ultra realistic cinematic. Jaga konsistensi wajah, pakaian, dan desain lokasi di seluruh scene. 
+
+
+Prompt 4: 
+Buatkan prompt video setiap scene yang mudah di copy berdasarkan cerita tadi. Durasi [16 detik] per scene, rasio 16;9. Buat dalam 850 karakter saja. Gunakan gambar karakter dan lokasi sebagai referensi. Setiap prompt berisi gerakan karakter, ekspresi, dialog Bahasa Indonesia, gerakan kamera, sound effect, dan musik dramatis. Jaga wajah dan pakaian tetap konsisten. Pisahkan setiap scene dalam kotak agar mudah saya copy dan generate.

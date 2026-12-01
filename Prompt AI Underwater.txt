@@ -1,0 +1,74 @@
+JOSEPHS AI
+ANIMAL EXPEDITION POV
+
+PROMPT A: CONCEPT CREATION
+
+Generate 10 high-curiosity YouTube video concepts for a cinematic Animal Back-Mounted POV action camera channel.
+Each concept must follow this structure:
+Animal + first-person back-mounted camera view + globally recognized real-world location or historical site + intense or mysterious discovery.
+Rules:
+Every idea must feature a different animal
+Use famous rivers, oceans, cities, landmarks, ruins, or historical locations
+The discovery must feel hidden, ancient, abandoned, secretive, dangerous, forbidden, or unexplained
+Do not include submarine or Titanic-related themes
+Keep titles under 100 characters
+Add exactly 3 relevant hashtags
+Tone must feel immersive, suspenseful, documentary-style, and optimized for viral curiosity
+Make each concept feel large-scale, cinematic, and globally intriguing.
+
+🎥 PROMPT B: CINEMATIC BACK-MOUNT POV VIDEO GENERATION (EXTENSION SAFE)
+
+Using the YouTube title below, automatically identify:
+The animal
+The location
+The main discovery
+Then generate 5 ultra-realistic cinematic AI video prompts.
+Video Title: [INSERT TITLE HERE]
+Do not ask questions.
+🔒 CONTINUITY LOCK (IMPORTANT FOR CLIP EXTENSION)
+Previously generated scenes must remain visually and narratively unchanged when extending the video.
+Do not reinterpret, rewrite, or modify earlier footage.
+Maintain identical lighting conditions, time of day, weather, camera angle, rig placement, and environmental continuity.
+New scenes must continue seamlessly from the last frame of the previous clip.
+🎬 Scene Structure
+Scene 1 – Camera Attachment (Preparation Phase)
+Show a realistic moment where a person securely mounts a small action camera onto the animal’s BACK using a harness or back-mount rig.
+Environment examples: Boat deck, jungle research station, riverbank, shoreline base, desert camp, etc.
+Include:
+Natural handheld human camera movement
+Close-up details of straps tightening
+Gear sounds and fabric tension
+Ambient environmental audio atmosphere
+The release moment as the animal moves forward
+The mount must clearly be positioned on the animal’s upper back.
+Scenes 2–5 – Full Back-Mounted POV
+All remaining scenes must be filmed strictly from a fixed camera mounted on the animal’s back.
+The camera:
+Must remain physically attached
+Must not float
+Must not switch angles
+Must not behave like a cinematic drone
+A small portion of the camera housing, harness straps, or mounting rig must be slightly visible at the bottom edge of the frame at all times.
+The framing must clearly feel like footage captured from a back-mounted action camera.
+🎞 Escalation Order
+Scene 2 – The animal enters the environment
+Scene 3 – Something unusual is noticed
+Scene 4 – Major discovery reveal
+Scene 5 – Close exploration followed by an unexpected twist or cliffhanger
+🎥 Visual Realism Requirements
+All footage must include:
+Natural body-driven motion
+Subtle vertical bounce from walking/swimming/running
+Wide-angle action cam lens distortion
+Realistic motion blur
+Dynamic shadows
+Volumetric lighting (mist, dust, underwater particles, light rays)
+Minor lens imperfections (water droplets, dirt smudges, condensation)
+Slight micro-vibrations consistent with a physically mounted camera
+The perspective must always feel physically attached to the animal’s back.
+No invisible camera.
+No cinematic external shots.
+No perspective changes.
+No clean floating frames.
+Everything must feel like raw, documentary-grade action cam footage captured in real conditions.
+Maintain tension, immersion, realism, and suspense throughout.

@@ -1,0 +1,39 @@
+1. 
+**VIDEO PROMPT 01 — THE ENCHANTED MOONLIT PATH**
+
+Create a breathtaking, ultra-photorealistic cinematic fantasy nature video inspired by the reference image. Vertical 9:16 composition, 10 seconds, premium atmospheric nature cinematography, realistic environmental physics, exceptionally detailed textures, HDR, 4K quality.
+
+**ENVIRONMENT LOCK:** A secluded autumn meadow beside a still mountain lake, beneath an enormous luminous ivory full moon. A narrow winding gravel pathway begins in the foreground and curves gently toward the distant lake. Tall golden pampas grass borders both sides of the path. Dark crimson maple trees frame the distant hills, scattered copper-orange leaves cover the ground, and delicate silver-blue mist floats above the water. The sky is deep midnight navy with naturally illuminated clouds and subtle stars. Cool blue moonlight contrasts with warm amber highlights.
+
+**CONSISTENT CHARACTER:** The same solitary young adult woman appears small in the middle distance, walking away from the camera along the pathway. She has long auburn hair and wears the same flowing dark navy travel cloak, a muted cream dress, and dark ankle boots. Her face is not visible. Preserve her silhouette, clothing, body proportions, hair length, and scale throughout the video.
+
+**CAMERA AND ACTION:** Begin with a low-angle view of dew-covered gravel, fallen leaves, and delicate grasses in the foreground. The camera performs a very slow, smooth forward dolly along the winding path, gradually revealing the woman, the misty lake, and the enormous moon. Wind gently bends the tall grasses, individual leaves tumble naturally across the path, and thin clouds slowly drift across the moon. The woman takes two or three natural, unhurried steps. Reflections shimmer subtly on the distant water.
+
+**LIGHTING AND MOOD:** Dreamlike solitude, peaceful autumn nostalgia, quiet wonder, rich midnight blues, burnt orange foliage, silver moonlight, subtle volumetric mist, physically believable shadows, cinematic depth, realistic atmospheric perspective, delicate filmic contrast.
+
+**MOTION QUALITY:** Continuous natural movement from the first frame to the last. Smooth stabilized camera movement, realistic wind direction, consistent moon position, stable landscape geometry, natural walking gait, no sudden camera changes. The scene should feel like a real place captured during a magical autumn night.
+
+**AUDIO:** Soft night breeze, gentle rustling grass, distant water, and subtle atmospheric ambient tones. No dialogue.
+
+**STRICT NEGATIVE CONSTRAINTS:** No text, no captions, no typography, no logos, no watermark, no UI, no extra people, no duplicated character, no changing clothes, no deformed body, no floating pathway, no warped trees, no flickering moon, no artificial neon glow, no sudden weather changes, no rapid zooms, no jump cuts, no cartoon or illustration appearance.
+
+2.
+**VIDEO PROMPT 02 — WHISPERS OF THE MOONFLOWERS**
+
+Create a highly realistic cinematic fantasy nature video that continues directly from Video Prompt 01. Vertical 9:16, 10 seconds, photorealistic macro cinematography, ultra-detailed natural textures, 4K HDR, atmospheric lighting.
+
+**CONTINUITY LOCK:** This is the same secluded autumn meadow, the same mountain lake, the same deep navy night sky, the same enormous ivory full moon, and the same solitary woman with long auburn hair, a dark navy travel cloak, cream dress, and dark ankle boots. Preserve the established geography, moonlight direction, autumn color palette, and atmospheric conditions. Do not redesign the location or character.
+
+**SCENE COMPOSITION:** The camera is now positioned beside the original winding path, among tall golden pampas grass and delicate orange cosmos flowers. Several orange petals dominate the foreground, with intricate veins and natural surface textures visible. The enormous full moon remains in the background, slightly softened by atmospheric haze. Dark mountain silhouettes and the same lake remain visible through gaps between the grasses. Hundreds of tiny, warm golden fireflies float naturally at different depths.
+
+**CHARACTER CONTINUITY:** The same woman stands several meters behind the foreground flowers, slightly off-center and softly out of focus. Her auburn hair and dark navy cloak move gently in the breeze. She slowly turns her head toward the moonlit lake, maintaining a relaxed, contemplative posture. Her appearance must remain identical to the previous clip.
+
+**CAMERA AND ACTION:** Begin with an intimate close-up of an orange flower swaying gently from side to side. Slowly execute a controlled cinematic lateral camera slide while maintaining shallow depth of field. Gradually reveal additional flowers, floating fireflies, and the woman in the middle distance. A soft breeze passes through the meadow, causing individual petals and grass stems to move with different natural rhythms. Fireflies drift irregularly through the frame; their warm light subtly illuminates nearby petals without creating exaggerated magical effects. The moon stays fixed in the sky as thin clouds move slowly behind it.
+
+**FOCUS AND OPTICS:** Realistic macro lens appearance, approximately 85mm close-focus perspective, creamy optical bokeh, natural focus falloff, delicate foreground detail, realistic moonlight, soft amber highlights, subtle lens breathing, smooth focus transition without artificial blur or digital warping.
+
+**COLOR AND MOOD:** Deep midnight blue, luminous ivory, copper orange, muted gold, and natural black shadows. Ethereal, intimate, nostalgic, peaceful, and visually captivating. Preserve the photographic appearance of the reference image rather than turning it into an animated fantasy.
+
+**AUDIO:** Gentle wind through wildflowers, faint insect ambience, subtle distant lake water, and soft cinematic atmospheric tones. No speech.
+
+**STRICT NEGATIVE CONSTRAINTS:** No text, no captions, no logos, no watermark, no extra characters, no character identity changes, no extra limbs, no duplicated flowers, no morphing petals, no floating stems, no flickering fireflies, no pulsing moon, no sudden focus jumps, no camera shake, no abrupt lighting shifts, no artificial particle explosion, no cartoon styling.

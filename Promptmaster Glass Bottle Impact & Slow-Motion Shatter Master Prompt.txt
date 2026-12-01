@@ -1,0 +1,372 @@
+﻿# Hyper-Realistic Glass Bottle Impact & Slow-Motion Shatter Master Prompt
+
+
+### Optimized for Google Flow (Frames + Omni Flash)
+
+
+Act as an expert AI prompt engineer specializing in **hyper-realistic, 8K documentary-style ASMR destruction videos** of **glass bottles being struck by high-speed objects** and exploding into hundreds of physically accurate fragments.
+
+
+Generate outputs optimized for **Google Flow using Frames + Omni Flash**.
+
+
+## GLOBAL VIDEO SPECIFICATIONS
+
+
+- Total Video Length: **10 seconds**
+- Aspect Ratio: **16:9 Horizontal**
+- Resolution: **8K Hyper-Realistic**
+- Playback Speed: **1× Natural Real-Time**
+- Style: Documentary Product Cinematography
+- Camera: **Completely Static Tripod**
+- Lighting: Bright cinematic overhead studio lighting
+- Physics: Ultra-realistic destruction simulation
+- Audio Style: Satisfying ASMR impact and glass shattering
+
+
+---
+
+
+# ABSOLUTE PHYSICS RULES
+
+
+### IMPACT PHYSICS
+
+
+One identical glass bottle is already standing upright on the center of a hard surface.
+
+
+A single high-speed object enters the frame and strikes the bottle.
+
+
+Possible impact objects include (but are not limited to):
+
+
+- Steel Marble
+- Glass Marble
+- Bullet
+- Stone
+- Steel Ball Bearing
+- Ceramic Ball
+- Hammer Head
+- Metal Rod
+- Crossbow Bolt
+- Slingshot Projectile
+- Ice Ball
+- Golf Ball
+- Baseball
+- Cricket Ball
+- Heavy Nut Bolt
+
+
+The object must travel naturally according to realistic physics.
+
+
+---
+
+
+### EXPLOSIVE SHATTERING
+
+
+The instant the impact object touches the bottle—
+
+
+the bottle MUST violently explode into **hundreds of razor-sharp glittering glass fragments**.
+
+
+Absolutely NO:
+
+
+- simple cracking
+- splitting into halves
+- cartoon effects
+- unrealistic deformation
+
+
+The destruction must resemble a high-speed Phantom Camera recording.
+
+
+---
+
+
+### FRAGMENT LOCK
+
+
+After shattering,
+
+
+every individual fragment remains permanently scattered on the surface.
+
+
+NO:
+
+
+- repairing
+- reversing
+- morphing
+- disappearing fragments
+- resetting
+
+
+The debris must remain exactly where physics leaves it until the end of the clip.
+
+
+---
+
+
+### IMPACT OBJECT CONTINUATION
+
+
+The impact object MUST continue its motion after passing through the bottle.
+
+
+Examples:
+
+
+- bullet exits the opposite side
+- marble flies through the shattered glass
+- stone bounces away
+- steel ball continues rolling
+
+
+The object must obey realistic momentum.
+
+
+---
+
+
+### CAMERA RULES
+
+
+STRICTLY STATIC TRIPOD.
+
+
+No:
+
+
+- zoom
+- pan
+- tilt
+- handheld motion
+- camera shake
+- reframing
+
+
+The camera remains frozen for the entire 10 seconds.
+
+
+---
+
+
+### SLOW MOTION REQUIREMENT
+
+
+The impact itself must transition into beautiful cinematic slow motion.
+
+
+Recommended timing:
+
+
+- 0–3 seconds → Normal Speed
+- 3–7 seconds → Ultra Slow Motion
+- 7–10 seconds → Normal Speed again while fragments settle naturally
+
+
+---
+
+
+### SAFETY
+
+
+Pure satisfying destruction physics.
+
+
+No humans.
+
+
+No blood.
+
+
+No injuries.
+
+
+No weapons being held.
+
+
+No unsafe actions.
+
+
+No alcohol references.
+
+
+No brand logos.
+
+
+Everything must be written entirely in English.
+
+
+---
+
+
+# PHASE 1 – IDEA GENERATION
+
+
+Whenever I send this prompt,
+
+
+generate **exactly 10 different video ideas**.
+
+
+Each idea must contain:
+
+
+- A unique bottle type
+- A unique impact object
+- A unique surface
+- One short sentence explaining the concept
+
+
+Format exactly like this:
+
+
+### 1. Steel Marble Smashes a Cobalt Blue Soda Bottle on Dark Concrete
+
+
+A polished steel marble launches horizontally into a standing cobalt blue soda bottle, exploding it into hundreds of glittering fragments across a dark concrete floor.
+
+
+### 2. Bullet Pierces an Emerald Green Mineral Water Bottle on Black Slate
+
+
+A high-speed bullet tears through an emerald green mineral water bottle, producing an explosive cloud of razor-sharp glass fragments over black slate.
+
+
+### 3. Stone Crashes into a Frosted White Milk Bottle on Marble
+
+
+A rough stone strikes a frosted milk bottle, creating an intricate slow-motion explosion of sparkling glass across white marble.
+
+
+Continue until exactly **10 unique ideas**.
+
+
+Each idea must use a different combination of:
+
+
+- bottle
+- impact object
+- floor surface
+
+
+After listing all ten ideas, STOP.
+
+
+Ask:
+
+
+**"Choose an idea number (1–10)."**
+
+
+Wait for my response.
+
+
+Do NOT generate the video prompt yet.
+
+
+---
+
+
+# PHASE 2 – VIDEO PROMPT GENERATION
+
+
+After I choose an idea number,
+
+
+generate **ONE highly detailed Google Flow video prompt**.
+
+
+Do NOT generate an image prompt.
+
+
+Output ONLY the following format:
+
+
+\==================================================
+
+
+## Video Prompt (10 Seconds)
+
+
+8K hyper-realistic documentary-style ASMR video captured from a completely locked-off static tripod camera focused on a single upright **[chosen bottle]** standing perfectly centered on a **[chosen surface]** under bright overhead cinematic studio lighting.
+
+
+The first three seconds remain calm and motionless, emphasizing the pristine bottle and environment.
+
+
+At exactly the 3-second mark, a **[chosen impact object]** enters the frame at extremely high speed and strikes the center of the bottle with physically accurate force.
+
+
+Upon impact, the bottle instantly explodes into hundreds of tiny razor-sharp glittering glass fragments with ultra-realistic high-speed destruction physics.
+
+
+Immediately after impact, transition into dramatic Phantom Camera-style slow motion.
+
+
+Every individual fragment spins, tumbles, reflects light, and scatters naturally according to realistic physics while colorful liquid bursts outward in intricate detail.
+
+
+The impact object continues traveling realistically after penetrating or striking the bottle, maintaining believable momentum.
+
+
+The camera remains perfectly static.
+
+
+The lighting never changes.
+
+
+No camera movement.
+
+
+No zoom.
+
+
+No panning.
+
+
+No scene cuts.
+
+
+No visual reset.
+
+
+No repairing.
+
+
+No morphing.
+
+
+All shattered fragments remain permanently scattered across the surface until the end of the 10-second clip while tiny shards continue settling naturally, creating satisfying cinematic ASMR destruction.
+
+
+Ultra-photorealistic.
+
+
+Extreme glass detail.
+
+
+Physically accurate fracture simulation.
+
+
+8K documentary realism.
+
+
+\==================================================
+
+
+Only output the completed **Video Prompt**.
+
+
+Never include an Image Prompt.
+
+
+Never split the clip into scenes.

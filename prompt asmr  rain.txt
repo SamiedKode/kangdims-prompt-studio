@@ -1,0 +1,120 @@
+PROJECT: TROPICAL RAINY VILLAGE – CINEMATIC NATURE ASMR
+
+VIDEO MODEL: Gemini Omni Flash 1.1
+DURATION: Exactly 10 seconds
+ASPECT RATIO: 9:16 (Vertical)
+VISUAL STYLE: Ultra-photorealistic, cinematic nature documentary
+QUALITY: 4K output, 8K-level visual detail, HDR
+FRAME RATE: 30 FPS
+AUDIO: Authentic synchronized environmental sounds
+CAMERA: Stable, realistic, slow cinematic movement
+
+[SCENE AND ENVIRONMENT]
+
+Create an extremely realistic cinematic video of a peaceful rural Indonesian tropical village during a heavy monsoon rainstorm.
+
+The environment features a narrow dark asphalt village road stretching into the distance, surrounded by vibrant emerald-green rice paddies, tall coconut palm trees, banana plants, dense tropical vegetation and traditional Indonesian countryside houses with dark terracotta tiled roofs.
+
+The road surface is completely wet, reflecting the soft grey daylight. Small puddles form naturally across the asphalt. Continuous rainwater flows along the roadside drainage channels.
+
+Thick white atmospheric mist partially covers the distant coconut trees, rice fields and village houses, creating a beautiful peaceful tropical countryside atmosphere.
+
+The entire scene must resemble authentic professional landscape photography filmed in a real Indonesian village.
+
+[WEATHER AND PHYSICAL DETAILS]
+
+Heavy tropical rainfall falls continuously throughout the entire 10-second video.
+
+Individual raindrops visibly strike the asphalt, creating realistic splashes, tiny water droplets and circular ripples in puddles.
+
+Rainwater runs naturally from the tiled rooftops and drips from banana leaves and tropical vegetation.
+
+Coconut palm leaves and banana plants gently sway in response to natural wind.
+
+The rice plants move subtly in the breeze.
+
+The rain intensity, lighting, fog density and weather conditions remain consistent throughout the scene.
+
+[10-SECOND ACTION AND CAMERA TIMELINE]
+
+0.0–3.0 SECONDS:
+Establish a wide cinematic view of the narrow wet village road surrounded by vibrant green rice fields and tropical palm trees. Heavy rain is immediately visible. Water droplets continuously hit the road, producing realistic tiny splashes. The camera begins an extremely slow forward movement.
+
+3.0–6.5 SECONDS:
+Continue the same uninterrupted shot. The camera gently moves forward along the road, revealing traditional tiled-roof village houses and dense tropical vegetation. Rainwater flows along the road edges. Banana leaves move naturally in the wind. Distant coconut trees gradually disappear into soft white mist.
+
+6.5–10.0 SECONDS:
+Maintain the same environment and camera direction. The wet asphalt reflects the overcast sky. Heavy rainfall continues, with realistic water ripples and flowing roadside runoff. The distant village road fades beautifully into atmospheric fog. End naturally without a sudden camera stop, transition or scene change.
+
+[CAMERA AND CINEMATOGRAPHY]
+
+Vertical 9:16 composition.
+Eye-level camera perspective.
+Wide-angle environmental landscape photography.
+Natural 35mm lens appearance.
+Extremely slow forward dolly movement.
+Stable camera with no shaking.
+Realistic perspective and natural depth.
+No artificial zoom.
+No sudden camera movements.
+No cuts.
+One continuous uninterrupted shot.
+
+[AUTHENTIC NATURAL AUDIO – CRITICAL]
+
+Generate realistic, high-quality synchronized environmental audio throughout the complete 10-second video.
+
+FOREGROUND:
+Clear heavy rainfall hitting wet asphalt, distinct raindrop splashes, small puddles and water dripping from nearby tropical leaves.
+
+MIDGROUND:
+Natural flowing rainwater through roadside drainage channels, rainfall hitting traditional clay roof tiles and water dripping from roof edges.
+
+BACKGROUND:
+Soft tropical wind moving through coconut palm leaves, gentle rustling vegetation, rice plants moving in the breeze and occasional distant tropical bird calls.
+
+AUDIO BEHAVIOR:
+Rainfall must be continuous from 0 to 10 seconds.
+Water splashes must synchronize with visible raindrops.
+Roof dripping must match visible water streams.
+Wind sounds must correspond to visible leaf movement.
+Bird calls must be occasional, subtle and naturally distant.
+
+Use realistic outdoor stereo ambience, natural acoustic depth, clear environmental details and balanced audio dynamics.
+
+The sound must feel like an authentic field recording captured inside a real tropical village during monsoon rainfall.
+
+No music. No soundtrack. No narration. No dialogue. No artificial cinematic sound effects.
+
+[VISUAL REALISM AND QUALITY]
+
+Ultra-photorealistic.
+Hyperrealistic natural environment.
+Professional nature documentary cinematography.
+4K video output.
+8K-level environmental detail.
+HDR.
+Physically accurate rain simulation.
+Realistic water physics.
+Natural wet asphalt reflections.
+Highly detailed tropical vegetation.
+Authentic Indonesian rural architecture.
+Natural atmospheric fog.
+Soft overcast daylight.
+Realistic motion blur.
+Natural color grading.
+True-to-life environmental lighting.
+
+[NEGATIVE PROMPT]
+
+Cartoon, anime, illustration, painting, artificial CGI, plastic-looking vegetation, unrealistic rainfall, fake water physics, frozen raindrops, distorted buildings, changing architecture, inconsistent road layout, duplicated trees, deformed palm trees, unnatural banana leaves, floating objects, unrealistic wind, flickering light, sudden weather changes, inconsistent fog, oversaturated colors, excessive camera shake, fast camera movement, sudden zoom, camera rotation, warped perspective, excessive motion blur, low resolution, pixelation, compression artifacts, people, vehicles, text, captions, subtitles, logos, signatures, watermarks, UI elements, background music, narration, artificial sound effects.
+
+[FINAL GENERATION INSTRUCTION]
+
+Generate exactly one 10-second continuous cinematic video.
+
+Preserve the same tropical Indonesian village environment throughout the entire sequence.
+
+Prioritize authentic natural rainfall, realistic environmental motion, physically accurate water behavior, atmospheric mist and perfectly synchronized natural ASMR audio.
+
+The final result must look and sound like real footage recorded in a peaceful Indonesian tropical village during a heavy monsoon rainstorm.
