@@ -13,7 +13,8 @@ const detailed = [];
 for (const item of catalog.catalog) {
   const detailResponse = await fetch(`${BASE_URL}/api/library/${encodeURIComponent(item.id)}`);
   if (!detailResponse.ok) throw new Error(`Detail gagal diambil: ${item.name}`);
-  detailed.push(await detailResponse.json());
+  const detail = await detailResponse.json();
+  detailed.push({ ...item, ...detail });
 }
 await fs.mkdir(PUBLIC_DIR, { recursive: true });
 await fs.writeFile(path.join(PUBLIC_DIR, 'library.json'), JSON.stringify({ generatedAt: new Date().toISOString(), total: detailed.length, catalog: detailed }, null, 2));
