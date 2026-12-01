@@ -4,8 +4,8 @@ const escapeHtml = (value = '') => String(value).replace(/[&<>\"']/g, (char) => 
 const formatBytes = (bytes) => bytes < 1024 ? `${bytes} B` : bytes < 1024 ** 2 ? `${(bytes / 1024).toFixed(1)} KB` : `${(bytes / 1024 ** 2).toFixed(1)} MB`;
 const textFiles = () => state.catalog.filter((item) => item.readable);
 
-const STATIC_EMAIL_HASH = '29ea910536008e82b2e5c42f52f2d8f2150148206f788acafce22afec15ca376';
-const STATIC_LICENSE_HASH = '5d827e68cf6998d24a5bfe4cc948a83165839d87b8efe71d2d343c9aec214688';
+const STATIC_EMAIL_HASH = 'd657af6d4bbd2b5b498e130880effb6a9fd6a63253042b86361ec2eb2d2a35eb';
+const STATIC_LICENSE_HASH = '427f9723f8358efd676358c7d9a3c5243ac2ab2e7750ce8fd001d9dd6cd53d7d';
 const STATIC_SITE = location.hostname.endsWith('.github.io') || new URLSearchParams(location.search).has('static');
 let staticLibraryCache;
 async function sha256(value) { const bytes = new TextEncoder().encode(value); const digest = await crypto.subtle.digest('SHA-256', bytes); return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, '0')).join(''); }
