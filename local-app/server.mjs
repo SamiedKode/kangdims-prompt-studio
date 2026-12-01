@@ -137,6 +137,7 @@ async function readDetail(id) {
   if (!absolute.startsWith(ROOT_DIR) || relative.startsWith('local-app')) throw new Error('Path tidak valid');
   const stat = await fs.stat(absolute);
   const row = { id, name: path.basename(relative), path: relative.replaceAll('\\', '/'), bytes: stat.size, kind: kindFor(relative), category: categoryFor(relative), readable: isTextFile(relative), thumbnailUrl: await thumbnailUrlFor(relative) };
+  if (row.readable) row.content = await fs.readFile(absolute, 'utf8');
   return row;
 }
 function json(res, status, payload) {
