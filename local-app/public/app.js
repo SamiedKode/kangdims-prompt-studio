@@ -136,6 +136,37 @@ function saveProject() { const title = ($('#briefInput').value.trim().split(/\n/
 function renderProjects() { $('#content').innerHTML = `<div class="section-head"><div><span class="pill dark">Browser storage</span><h1>Proyek tersimpan</h1><p>Draft hasil Prompt Lab yang disimpan di perangkat ini.</p></div><button class="btn primary small" data-route-action="lab">+ Proyek baru</button></div>${state.projects.length ? `<div class="grid">${state.projects.map((project) => `<article class="card source-card"><span class="tag">Draft prompt</span><h3>${escapeHtml(project.title)}</h3><p>${escapeHtml(project.source)} · ${new Date(project.savedAt).toLocaleDateString('id-ID')}</p><div class="card-foot"><button class="text-btn" data-project-id="${project.id}">Buka di Lab →</button><button class="text-btn" data-delete-project="${project.id}">Hapus</button></div></article>`).join('')}</div>` : '<div class="empty">Belum ada proyek. Mulai dari Prompt Lab lalu simpan draft pertamamu.</div>'}`; bindContent(); document.querySelectorAll('[data-delete-project]').forEach((button) => button.addEventListener('click', () => { state.projects = state.projects.filter((item) => item.id !== button.dataset.deleteProject); localStorage.setItem('prompt-studio-projects', JSON.stringify(state.projects)); renderProjects(); })); document.querySelectorAll('[data-project-id]').forEach((button) => button.addEventListener('click', () => { const project = state.projects.find((item) => item.id === button.dataset.projectId); navigate('lab'); setTimeout(() => { $('#briefInput').value = project.prompt; $('#output').textContent = project.prompt; }, 50); })); }
 function renderUpdates() { $('#content').innerHTML = `<div class="section-head"><div><span class="pill dark">Local release notes</span><h1>Update workspace</h1><p>Catatan implementasi pusat kreatif lokal.</p></div></div><div class="timeline"><article class="card update-card"><p class="meta">Versi lokal · sekarang</p><h3>RYULAB PROMPT STUDIO</h3><ul><li>Katalog otomatis membaca sumber teks dari folder induk.</li><li>Prompt Lab menyusun brief, durasi, dan rasio menjadi prompt terstruktur.</li><li>File biner ditahan sebagai metadata dan tidak pernah dieksekusi.</li></ul></article><article class="card update-card"><p class="meta">Dasar rekonstruksi · teramati</p><h3>Workspace berorientasi materi</h3><p>UI memakai pola sidebar member, topbar, kartu materi, progres, navigasi hash, dan area bantuan yang teramati pada situs referensi. Konten kreatifnya berasal dari folder lokal, bukan dari aset privat situs.</p></article></div>`; }
 function renderHelp() { $('#content').innerHTML = `<div class="section-head"><div><span class="pill dark">Kami bantu</span><h1>Bantuan</h1><p>Catatan penggunaan dan batasan lokal.</p></div></div><div class="two-col"><section class="panel"><h2>Alur cepat</h2><ol><li>Masuk di halaman lokal.</li><li>Buka Semua sumber untuk mencari prompt.</li><li>Klik Buka pada sumber teks untuk membaca isi lengkap.</li><li>Kirim sumber tersebut ke Prompt Lab.</li><li>Buat prompt, salin, lalu simpan sebagai proyek bila perlu.</li></ol><p>Server hanya membaca folder. Tidak ada file yang diubah.</p></section><section class="panel"><h2>Batasan aman</h2><ul class="hint-list"><li><b>PDF / ZIP</b> Ditampilkan sebagai metadata karena tidak aman untuk dieksekusi atau diubah otomatis.</li><li><b>AI eksternal</b> Belum dipanggil. Prompt Lab bekerja offline dengan template lokal.</li><li><b>Login</b> Validasi dilakukan di server localhost menggunakan hash.</li></ul></section></div>`; }
-async function openSource(id) { const data = await api(`/api/library/${id}`); $('#content').innerHTML = `<section class="card detail-panel">${sourceThumb(data, true)}<a class="back-link" href="#/library">← Kembali ke katalog</a><div class="section-head" style="margin-top:0"><div><span class="pill dark">${escapeHtml(data.kind)} · ${escapeHtml(data.category)}</span><h1>${escapeHtml(data.name)}</h1><p>${escapeHtml(data.path)} · ${formatBytes(data.bytes)}</p></div><button class="btn primary" id="useInLab">Gunakan di Prompt Lab →</button></div><pre class="source-body">${escapeHtml(data.content)}</pre></section>`; $('#useInLab').addEventListener('click', () => { state.selected = state.catalog.find((item) => item.id === id); navigate('lab'); }); }
+async function copyText(text) {
+  if (navigator.clipboard?.writeText) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const area = document.createElement('textarea');
+  area.value = text;
+  area.setAttribute('readonly', '');
+  area.style.position = 'fixed';
+  area.style.opacity = '0';
+  document.body.appendChild(area);
+  area.select();
+  const copied = document.execCommand('copy');
+  area.remove();
+  if (!copied) throw new Error('Clipboard tidak tersedia.');
+}
+async function openSource(id) {
+  const data = await api(`/api/library/${id}`);
+  const content = data.content || '';
+  $('#content').innerHTML = `<section class="card detail-panel">${sourceThumb(data, true)}<a class="back-link" href="#/library">← Kembali ke katalog</a><div class="section-head" style="margin-top:0"><div><span class="pill dark">${escapeHtml(data.kind)} · ${escapeHtml(data.category)}</span><h1>${escapeHtml(data.name)}</h1><p>${escapeHtml(data.path)} · ${formatBytes(data.bytes)}</p></div><div class="detail-actions"><button class="btn ghost" id="copySource">Salin teks</button><button class="btn primary" id="useInLab">Gunakan di Prompt Lab →</button></div></div><pre id="sourceBody" class="source-body">${escapeHtml(content)}</pre></section>`;
+  $('#copySource').addEventListener('click', async () => {
+    const button = $('#copySource');
+    try {
+      await copyText(content);
+      button.textContent = 'Tersalin ✓';
+    } catch {
+      button.textContent = 'Salin gagal';
+    }
+    setTimeout(() => { button.textContent = 'Salin teks'; }, 1600);
+  });
+  $('#useInLab').addEventListener('click', () => { state.selected = state.catalog.find((item) => item.id === id); navigate('lab'); });
+}
 function bindContent() { document.querySelectorAll('[data-open-source]').forEach((button) => button.addEventListener('click', () => openSource(button.dataset.openSource))); document.querySelectorAll('[data-route-action]').forEach((button) => button.addEventListener('click', () => navigate(button.dataset.routeAction))); }
 init();
