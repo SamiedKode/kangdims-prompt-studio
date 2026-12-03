@@ -4,8 +4,8 @@ const escapeHtml = (value = '') => String(value).replace(/[&<>\"']/g, (char) => 
 const formatBytes = (bytes) => bytes < 1024 ? `${bytes} B` : bytes < 1024 ** 2 ? `${(bytes / 1024).toFixed(1)} KB` : `${(bytes / 1024 ** 2).toFixed(1)} MB`;
 const textFiles = () => state.catalog.filter((item) => item.readable);
 
-const STATIC_EMAIL_HASH = 'd657af6d4bbd2b5b498e130880effb6a9fd6a63253042b86361ec2eb2d2a35eb';
-const STATIC_LICENSE_HASH = '427f9723f8358efd676358c7d9a3c5243ac2ab2e7750ce8fd001d9dd6cd53d7d';
+const STATIC_EMAIL_HASH = '0776ad6b1ea8980cca066e376fc3f9f1d231479255c2b8ac90373733ffbc6d3e';
+const STATIC_LICENSE_HASH = '29400aadfd717c21fd6bd5aaede47c06c2f9fbb75e7bc705da53953cbc803f09';
 const STATIC_SITE = location.hostname.endsWith('.github.io') || new URLSearchParams(location.search).has('static');
 let staticLibraryCache;
 const CREATOR_URL = 'https://lynk.id/ryulab_id';
